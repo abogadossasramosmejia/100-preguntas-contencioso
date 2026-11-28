@@ -423,7 +423,7 @@ const CONFIG = { CINTA: "preparacion", /* "preparacion": citas para el examen ·
 const MODO_DEMO = !CONFIG.ENDPOINT;
 /* Versión de esta compilación. Si hay una más nueva publicada, la página se recarga sola
    (GitHub Pages deja que el navegador guarde la página hasta 10 minutos). */
-const VERSION = "20261127215321";
+const VERSION = "20261127215417";
 (function buscarVersionNueva(){
   if(!/^https?:/.test(location.protocol)) return;
   fetch(location.pathname + "?nocache=" + Date.now(), {cache:"no-store"}).then(r => r.text()).then(t => {
@@ -763,7 +763,6 @@ function vRuta(){
     </div>
     <a class="tarjeta-ext" href="https://consejodeestado.gov.co/buscador-de-jurisprudencia2/index.htm" target="_blank" rel="noopener">
       <span class="logo-ce grande" role="img" aria-label="Logo del Consejo de Estado"></span>
-      <span class="ceja gris" style="margin:0">Fuente oficial · Relatoría del Consejo de Estado</span>
       <b>Buscador de jurisprudencia</b>
       <span class="ext-url">consejodeestado.gov.co <span class="flecha">→</span></span>
     </a>
