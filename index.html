@@ -295,11 +295,13 @@ tr.fila-activa td:first-child{color:var(--rojo);font-weight:600}
 .logo-ufps-mini{flex:none;width:18px;height:18px}
 .sello-fuente{display:inline-flex;align-items:center;background:#fff;padding:2px 5px;border-radius:2px}
 /* Cinta de felicitaciones */
-.cinta{display:flex;align-items:stretch;overflow:hidden;background:var(--rojo);color:#fff}
-.cinta-etq{flex:none;z-index:1;display:flex;align-items:center;gap:14px;padding:8px 14px 8px 20px;background:var(--tinta);font:600 11.5px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase}
+.cinta-zona{position:fixed;left:0;right:0;bottom:0;z-index:20}
+.cinta{display:flex;align-items:stretch;overflow:hidden;background:var(--rojo);color:#fff;box-shadow:0 -6px 18px rgba(0,0,0,.12)}
+body.con-cinta{padding-bottom:40px}
+.cinta-etq{flex:none;z-index:1;display:flex;align-items:center;gap:12px;padding:5px 12px 5px 18px;background:var(--tinta);font:600 11.5px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase}
 .cinta-etq-txt{display:flex;flex-direction:column;gap:2px}
 .cinta-etq-txt small{font-weight:500;font-size:10px;color:#BDBDBD;letter-spacing:.12em}
-.cinta-pausa{flex:none;width:28px;height:28px;padding:0;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:none;color:#fff;font:600 10px/1 var(--sans);letter-spacing:0;display:grid;place-items:center}
+.cinta-pausa{flex:none;width:26px;height:26px;padding:0;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:none;color:#fff;font:600 10px/1 var(--sans);letter-spacing:0;display:grid;place-items:center}
 .cinta-pausa:hover{border-color:#fff}
 .cinta.pausada .cinta-pista{animation-play-state:paused}
 .cinta-item.propio .cinta-nombre{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
@@ -308,13 +310,14 @@ tr.fila-activa td:first-child{color:var(--rojo);font-weight:600}
 .cinta-pista{display:flex;width:max-content;animation:cinta-avance var(--cinta-dur,400s) linear infinite}
 .cinta:hover .cinta-pista{animation-play-state:paused}
 .cinta-grupo{display:flex;flex:none}
-.cinta-item{display:inline-flex;align-items:baseline;gap:.45em;padding:12px 0;white-space:nowrap;font:400 17px/1.2 var(--serif)}
+.cinta-item{display:inline-flex;align-items:baseline;gap:.45em;padding:9px 0;white-space:nowrap;font:400 16px/1.2 var(--serif)}
 .cinta-nombre{font-weight:700;font-variant:small-caps;letter-spacing:.03em}
 .cinta-msg{font-style:italic;color:rgba(255,255,255,.92)}
+.cinta-autor{font:600 11px/1 var(--sans);font-style:normal;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.78);margin-left:10px}
 .cinta-sep{display:inline-block;width:7px;height:7px;background:#fff;margin:0 26px;transform:translateY(-2px)}
 @keyframes cinta-avance{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.cinta-pista{animation-duration:calc(var(--cinta-dur,400s)*3)}}
-@media (max-width:640px){.cinta-etq{padding:6px 10px;gap:10px}.cinta-etq-txt small{display:none}.cinta-item{font-size:15px}}
+@media (max-width:640px){.cinta-etq{padding:6px 8px}.cinta-etq-txt{display:none}.cinta-item{font-size:15px}.cinta-autor{font-size:10px}}
 footer.pie{background:#151515;color:#A8A8A8;padding:16px 0;font-size:12.5px;line-height:1.45}
 .pie-fila{display:flex;justify-content:space-between;align-items:center;gap:10px 28px;flex-wrap:wrap}
 .pie-marca{display:flex;gap:12px;align-items:center;min-width:0;flex:1 1 420px;max-width:620px}
@@ -391,6 +394,7 @@ footer.pie button{background:none;border:none;padding:0;color:#D0D0D0;text-decor
   </div>
 </header>
 <main id="app"></main>
+<div class="cinta-zona" id="cinta-zona"></div>
 <footer class="pie">
   <div class="contenedor pie-fila">
     <div class="pie-marca">
@@ -414,7 +418,7 @@ footer.pie button{background:none;border:none;padding:0;color:#D0D0D0;text-decor
    Con la URL del servidor (Google Apps Script) se activa el
    registro real y el panel del docente lee la hoja de cálculo.
    ============================================================ */
-const CONFIG = { ENDPOINT: "https://script.google.com/macros/s/AKfycbwcwnhMxNkBRHacHywsnwZ1gqK6QpDkAaIlT7qbiW2YNwRWhxO0i0A-jmFSvTSMLQhs/exec", TOTAL: 100 };
+const CONFIG = { CINTA: "preparacion", /* "preparacion": citas para el examen · "felicitacion": mensajes de felicitación */ ENDPOINT: "https://script.google.com/macros/s/AKfycbwcwnhMxNkBRHacHywsnwZ1gqK6QpDkAaIlT7qbiW2YNwRWhxO0i0A-jmFSvTSMLQhs/exec", TOTAL: 100 };
 const MODO_DEMO = !CONFIG.ENDPOINT;
 
 /* ===================== CONTENIDO ===================== */
@@ -553,6 +557,8 @@ const letra = i => "ABCDEFG"[i];
 const dos = n => String(n).padStart(2,"0");
 const P = id => PREGUNTAS.find(p => p.id === id);
 const esc = t => String(t).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+/* Citas verificadas (fuente/citas.json), inyectadas al construir */
+const CITAS = /*INICIO_CITAS*/[]/*FIN_CITAS*/;
 const MENSAJES_CINTA = [
   "su tenacidad convirtió cada desafío en una lección de excelencia.",
   "ha demostrado que el rigor intelectual y la integridad caminan juntos.",
@@ -590,11 +596,23 @@ function cinta(){
   const nombres = (usuario && usuario.companeros) || [];
   if(!nombres.length) return "";
   // Cada estudiante conserva siempre su mensaje; su propio nombre abre la cinta y va subrayado.
-  const items = nombres.map((n, i) => ({n, m: MENSAJES_CINTA[i % MENSAJES_CINTA.length], propio: !!usuario.nombre && n === usuario.nombre}));
+  const prep = CONFIG.CINTA === "preparacion" && CITAS.length;
+  const items = nombres.map((n, i) => {
+    const c = prep ? CITAS[i % CITAS.length] : null;
+    const m = c ? `«${esc(c.texto)}» <span class="cinta-autor">${esc(c.autor)}${c.obra ? ", " + esc(c.obra) : ""}</span>` : MENSAJES_CINTA[i % MENSAJES_CINTA.length];
+    return {n, m, propio: !!usuario.nombre && n === usuario.nombre};
+  });
   const k = items.findIndex(x => x.propio);
   const orden = k > 0 ? items.slice(k).concat(items.slice(0, k)) : items;
   const grupo = oculto => `<div class="cinta-grupo"${oculto ? ' aria-hidden="true"' : ""}>${orden.map(x => `<span class="cinta-item${x.propio ? " propio" : ""}"><span class="cinta-nombre">${esc(x.n)},</span><span class="cinta-msg">${x.m}</span><span class="cinta-sep" aria-hidden="true"></span></span>`).join("")}</div>`;
-  return `<section class="cinta${cintaPausada ? " pausada" : ""}" aria-label="Felicitaciones a los estudiantes de Derecho Contencioso Administrativo"><div class="cinta-etq"><span class="cinta-etq-txt">Felicitaciones<small>Contencioso Administrativo · UFPS</small></span><button class="cinta-pausa" data-accion="cinta" aria-label="${cintaPausada ? "Reanudar" : "Pausar"} la cinta" title="${cintaPausada ? "Reanudar" : "Pausar"}">${cintaPausada ? "▶" : "❚❚"}</button></div><div class="cinta-ventana"><div class="cinta-pista" id="cinta-pista">${grupo(false)}${grupo(true)}</div></div></section>`;
+  return `<section class="cinta${cintaPausada ? " pausada" : ""}" aria-label="Mensajes para los estudiantes de Derecho Contencioso Administrativo"><div class="cinta-etq"><span class="cinta-etq-txt">${CONFIG.CINTA === "preparacion" && CITAS.length ? "Rumbo al examen final" : "Felicitaciones"}<small>Contencioso Administrativo · UFPS</small></span><button class="cinta-pausa" data-accion="cinta" aria-label="${cintaPausada ? "Reanudar" : "Pausar"} la cinta" title="${cintaPausada ? "Reanudar" : "Pausar"}">${cintaPausada ? "▶" : "❚❚"}</button></div><div class="cinta-ventana"><div class="cinta-pista" id="cinta-pista">${grupo(false)}${grupo(true)}</div></div></section>`;
+}
+function pintarCinta(){
+  const zona = document.getElementById("cinta-zona"); if(!zona) return;
+  const html = (usuario && vista !== "sesion" && vista !== "docente") ? cinta() : "";
+  zona.innerHTML = html;
+  document.body.classList.toggle("con-cinta", !!html);
+  if(html){ ajustarCinta(); if(document.fonts && document.fonts.ready) document.fonts.ready.then(ajustarCinta); }
 }
 function ajustarCinta(){
   const pista = document.getElementById("cinta-pista"); if(!pista || !pista.firstChild) return;
@@ -629,10 +647,10 @@ function pintarCabecera(){
 function render(){
   pintarCabecera();
   document.getElementById("pie-demo").innerHTML = MODO_DEMO ? `<p class="pie-demo-txt">Modo demo: su avance se guarda solo en este navegador. <button data-accion="restablecer">Restablecer</button></p>` : "";
-  if(vista === "docente") return vDocente();
-  if(!usuario){ app.innerHTML = vIngreso(); return; }
-  app.innerHTML = (vista !== "sesion" ? cinta() : "") + {ruta:vRuta, sesion:vPregunta, resultado:vResultado, tarjetas:vTarjetas, simulacro:vSimulacro, errores:vErrores, herramientas:vHerramientas}[vista]();
-  if(vista !== "sesion"){ ajustarCinta(); if(document.fonts && document.fonts.ready) document.fonts.ready.then(ajustarCinta); }
+  if(vista === "docente"){ pintarCinta(); return vDocente(); }
+  if(!usuario){ app.innerHTML = vIngreso(); pintarCinta(); return; }
+  app.innerHTML = {ruta:vRuta, sesion:vPregunta, resultado:vResultado, tarjetas:vTarjetas, simulacro:vSimulacro, errores:vErrores, herramientas:vHerramientas}[vista]();
+  pintarCinta();
 }
 
 /* ===================== TABLERO 10 x 10 ===================== */
