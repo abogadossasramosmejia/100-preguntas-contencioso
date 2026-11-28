@@ -431,7 +431,7 @@ const CONFIG = { CINTA: "preparacion", /* "preparacion": citas para el examen ·
 const MODO_DEMO = !CONFIG.ENDPOINT;
 /* Versión de esta compilación. Si hay una más nueva publicada, la página se recarga sola
    (GitHub Pages deja que el navegador guarde la página hasta 10 minutos). */
-const VERSION = "20261127215509";
+const VERSION = "20261127222126";
 (function buscarVersionNueva(){
   if(!/^https?:/.test(location.protocol)) return;
   fetch(location.pathname + "?nocache=" + Date.now(), {cache:"no-store"}).then(r => r.text()).then(t => {
@@ -1153,12 +1153,21 @@ document.addEventListener("change", ev => {
 });
 function rutaPorHash(){ if(location.hash === "#docente"){ vista = "docente"; } render(); }
 addEventListener("hashchange", rutaPorHash);
-if(usuario) evento("ingreso");
 if(usuario && !MODO_DEMO){
+  /* Al abrir: se actualizan nombre y compañeros, y se sincroniza el avance con el servidor.
+     El ingreso se registra después, para no reenviar un avance que el servidor ya reinició. */
   fetch(CONFIG.ENDPOINT, {method:"POST", body:JSON.stringify({accion:"entrar", correo:usuario.correo})})
-    .then(r => r.json()).then(j => { if(j.ok){ usuario.grupo = j.grupo; usuario.nombre = j.nombre || ""; usuario.companeros = j.companeros || []; escribir(K_USUARIO, usuario); if(vista !== "sesion" && vista !== "docente") render(); } })
-    .catch(() => {});
-}
+    .then(r => r.json()).then(j => {
+      if(!j.ok) return;
+      usuario.grupo = j.grupo; usuario.nombre = j.nombre || ""; usuario.companeros = j.companeros || []; escribir(K_USUARIO, usuario);
+      const remoto = j.estado;
+      if(usuario.grupo === "Docente" && !remoto && intentosTotales(estado) > 0){ estado = {q:{}}; guardarEstado(); escribir(kCola(usuario.correo), []); }
+      else if(remoto && intentosTotales(remoto) > intentosTotales(estado)){ estado = remoto; guardarEstado(); }
+      if(vista !== "sesion" && vista !== "docente") render();
+    })
+    .catch(() => {})
+    .finally(() => evento("ingreso"));
+} else if(usuario) evento("ingreso");
 rutaPorHash();
 </script>
 </body>
