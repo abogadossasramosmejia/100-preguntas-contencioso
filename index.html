@@ -1,0 +1,1034 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>100 preguntas preparatorias</title>
+<meta name="description" content="Recurso de estudio para el examen final de Derecho Contencioso Administrativo (UFPS, 1351902).">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Rojo del símbolo institucional UFPS */
+  --rojo:#E2021A; --rojo-osc:#9E0716; --rojo-tinte:#FDEBED;
+  --tinta:#111111; --texto:#2A2A2A; --gris:#6A6A6A; --gris-claro:#9A9A9A;
+  --regla:#D8D8D8; --regla-suave:#ECECEC; --papel:#FFFFFF; --hueso:#F6F4F0;
+  --verde:#1F6B45; --verde-tinte:#EAF3EE;
+  --serif:"Source Serif 4", Georgia, "Times New Roman", serif;
+  --sans:"Libre Franklin", "Helvetica Neue", Arial, sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papel);color:var(--texto);font:16px/1.6 var(--sans)}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--rojo);outline-offset:3px}
+.contenedor{max-width:1120px;margin:0 auto;padding:0 20px}
+.angosto{max-width:780px}
+.ceja{font:600 12px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--rojo);margin:0 0 14px}
+.ceja.gris{color:var(--gris)}
+.flecha{display:inline-block;transition:transform .2s}
+a.enlace,button.enlace{background:none;border:none;padding:0;color:var(--tinta);font-weight:600;border-bottom:2px solid var(--rojo);line-height:1.3}
+button.enlace:hover .flecha{transform:translateX(4px)}
+.btn{display:inline-flex;align-items:center;gap:10px;border:2px solid var(--rojo);background:var(--rojo);color:#fff;padding:12px 22px;font-weight:600;font-size:15px;letter-spacing:.01em;border-radius:0}
+.btn:hover{background:var(--rojo-osc);border-color:var(--rojo-osc)}
+.btn:hover .flecha{transform:translateX(4px)}
+.btn.sec{background:transparent;color:var(--tinta);border-color:var(--tinta)}
+.btn.sec:hover{background:var(--tinta);color:#fff}
+.btn:disabled{opacity:.35;cursor:not-allowed}
+.btn.chico{padding:8px 14px;font-size:14px}
+
+/* Encabezado */
+.franja{height:4px;background:var(--rojo)}
+header.cab{background:#fff;border-bottom:1px solid var(--regla);position:sticky;top:0;z-index:10}
+.cab-fila{display:flex;align-items:center;gap:14px;padding:14px 0 12px}
+.logo{flex:none;width:48px;height:48px;display:block}
+.marca{display:flex;align-items:center;gap:14px;flex:1;min-width:0;color:inherit;text-decoration:none}
+.marca:hover b{text-decoration:underline;text-decoration-color:var(--rojo);text-underline-offset:3px}
+.marca-txt{min-width:0}
+.marca-txt b{display:block;font:600 18px/1.2 var(--serif);color:var(--tinta)}
+.marca-txt span{display:block;font-size:12.5px;color:var(--gris);letter-spacing:.02em}
+.quien{flex:none;text-align:right;font-size:13px;line-height:1.35;color:var(--gris)}
+.quien b{display:block;color:var(--tinta);font-weight:600;max-width:240px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.quien button{background:none;border:none;padding:0;color:var(--rojo);font-size:12.5px;font-weight:600;text-decoration:underline}
+nav.menu{display:flex;gap:26px;overflow-x:auto;scrollbar-width:none}
+nav.menu::-webkit-scrollbar{display:none}
+.menu button{background:none;border:none;padding:10px 0 11px;font:600 12.5px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--gris);border-bottom:3px solid transparent;white-space:nowrap}
+.menu button:hover{color:var(--tinta)}
+.menu button[aria-current="true"]{color:var(--tinta);border-bottom-color:var(--rojo)}
+.menu .num{color:var(--rojo);margin-left:4px}
+
+/* Secciones */
+.banda{padding:56px 0}
+.banda.hueso{background:var(--hueso)}
+.banda.borde{border-top:1px solid var(--regla)}
+h1.titular{font:600 clamp(40px,7.2vw,80px)/1.02 var(--serif);color:var(--tinta);letter-spacing:-.015em;margin:0 0 22px;max-width:15ch}
+h1.titular em{font-style:normal;color:var(--rojo)}
+h1.titular.medio{font-size:clamp(34px,5.4vw,56px);max-width:20ch}
+.entrada{font:400 clamp(19px,2.3vw,23px)/1.5 var(--serif);color:var(--texto);max-width:640px;margin:0 0 30px}
+h2.seccion{font:600 clamp(28px,3.6vw,40px)/1.1 var(--serif);color:var(--tinta);margin:0 0 10px;letter-spacing:-.01em}
+.seccion-bajada{color:var(--gris);margin:0 0 30px;max-width:620px}
+.firma{border-left:3px solid var(--rojo);padding:2px 0 2px 14px;margin:-4px 0 26px;font-size:14px;line-height:1.45;color:var(--gris)}
+.firma b{display:block;font:600 17px/1.3 var(--serif);color:var(--tinta)}
+.demo{display:inline-block;font:600 11.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--rojo-osc);border:1px solid var(--rojo);padding:6px 9px;margin:0 0 22px}
+
+/* Ingreso */
+.ingreso{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center}
+.form-ingreso{max-width:460px}
+.form-ingreso label{display:block;font:600 12px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--tinta);margin:0 0 6px}
+.campo-linea{display:flex;gap:0;border-bottom:2px solid var(--tinta)}
+.campo-linea:focus-within{border-color:var(--rojo)}
+.campo-linea input{flex:1;min-width:0;border:none;background:transparent;padding:12px 2px;font-size:18px;outline:none}
+.form-ingreso .btn{margin-top:18px}
+.error{color:var(--rojo);font-size:14px;margin:10px 0 0;min-height:1.2em}
+.nota-privada{font-size:13px;color:var(--gris);margin:18px 0 0;max-width:440px}
+.pie-ilustr{font:italic 400 15px/1.45 var(--serif);color:var(--gris);margin:14px 0 0}
+
+/* Tablero 10 x 10 */
+.tablero{display:grid;grid-template-columns:30px repeat(10,1fr);gap:5px;max-width:420px;width:100%}
+.tablero .fila-et{font:600 12px/1 var(--serif);color:var(--gris);display:flex;align-items:center}
+.casilla{aspect-ratio:1;border:1px solid #C9C9C9;background:#fff}
+.casilla.pend{border:1px dashed #C9C4BB;background:transparent}
+.casilla.dom{background:var(--rojo);border-color:var(--rojo)}
+.casilla.rep{border-color:var(--rojo);background:repeating-linear-gradient(45deg,var(--rojo) 0 1.5px,#fff 1.5px 5px)}
+.casilla.vista{border-color:var(--tinta)}
+.leyenda{display:flex;flex-wrap:wrap;gap:16px;margin:16px 0 0;font-size:12.5px;color:var(--gris)}
+.leyenda span{display:inline-flex;align-items:center;gap:6px}
+.leyenda i{display:inline-block;width:12px;height:12px}
+.mi-avance{display:grid;grid-template-columns:auto 1fr;gap:60px;align-items:start}
+.cifra-grande{font:600 clamp(72px,11vw,128px)/.9 var(--serif);color:var(--rojo);letter-spacing:-.03em}
+.cifra-grande small{font-size:.42em;vertical-align:.9em;margin-left:2px}
+.cifra-pie{font:400 18px/1.4 var(--serif);color:var(--tinta);margin:8px 0 24px}
+.datos{list-style:none;margin:0;padding:0;border-top:1px solid var(--regla)}
+.datos li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--regla);font-size:15px}
+.datos li b{font:600 18px var(--serif);color:var(--tinta)}
+
+/* Índice de estaciones */
+.indice{list-style:none;margin:0;padding:0;border-top:2px solid var(--tinta)}
+.indice li{border-bottom:1px solid var(--regla)}
+.est{display:grid;grid-template-columns:84px 1fr 190px 28px;gap:18px;align-items:center;width:100%;text-align:left;background:none;border:none;padding:22px 8px;transition:background .15s}
+button.est:hover{background:var(--hueso)}
+button.est:hover .est-num{color:var(--rojo)}
+button.est:hover .flecha{transform:translateX(5px)}
+.est-num{font:600 44px/1 var(--serif);color:var(--tinta);letter-spacing:-.02em;transition:color .15s}
+.est.dominada .est-num{color:var(--rojo)}
+.est-tit{font:600 21px/1.25 var(--serif);color:var(--tinta);margin:0 0 3px}
+.est-temas{font-size:14px;color:var(--gris)}
+.est-estado{font-size:13px;color:var(--gris)}
+.est-estado b{display:block;font-weight:600;color:var(--tinta);margin-bottom:6px}
+.est.dominada .est-estado b{color:var(--rojo)}
+.regla-avance{height:3px;background:var(--regla-suave);position:relative}
+.regla-avance i{position:absolute;left:0;top:0;bottom:0;background:var(--rojo)}
+.est .flecha{color:var(--rojo);font-size:20px}
+.est.cerrada{cursor:default}
+.est.cerrada .est-num,.est.cerrada .est-tit{color:#B8B8B8}
+.sello{display:flex;gap:22px;align-items:center;margin:40px 0 0;padding:24px 0 0;border-top:1px solid var(--regla)}
+.sello-svg{flex:none;width:108px;height:108px;color:#C4C4C4}
+.sello-svg text{font-family:"Libre Franklin",Arial,sans-serif;font-weight:600;fill:currentColor}
+.sello-svg .sello-num{font-family:"Source Serif 4",Georgia,serif;font-weight:700}
+.sello.ganado .sello-svg{color:var(--rojo)}
+.sello b{font:600 20px var(--serif);color:var(--tinta)}
+.sello p{margin:4px 0 0;color:var(--gris);font-size:15px}
+
+/* Pregunta */
+.sesion-cab{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 26px}
+.volver{background:none;border:none;padding:0;font:600 13px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--tinta)}
+.volver:hover{color:var(--rojo)}
+.reloj{font:600 15px var(--serif);color:var(--rojo);font-variant-numeric:tabular-nums}
+.segmentos{display:flex;gap:4px;margin:0 0 30px}
+.segmentos i{flex:1;height:3px;background:var(--regla-suave)}
+.segmentos i.ok{background:var(--verde)}
+.segmentos i.mal{background:var(--rojo)}
+.segmentos i.hecha{background:var(--tinta)}
+.segmentos i.actual{background:var(--tinta);opacity:.35}
+.contexto{background:var(--hueso);border-left:4px solid var(--rojo);padding:20px 24px 18px;margin:0 0 28px}
+.contexto .ceja{margin:0 0 10px}
+.ctx-txt{font:400 19px/1.6 var(--serif);color:var(--tinta);margin:0 0 10px}
+.ctx-cita{font-size:13.5px;line-height:1.5;color:var(--gris);margin:0}
+.contexto.compacta{padding:14px 16px;margin:0 0 18px}
+.contexto.compacta .ctx-txt{font-size:16.5px}
+.enunciado{font:600 clamp(24px,3.4vw,32px)/1.28 var(--serif);color:var(--tinta);margin:0 0 30px;letter-spacing:-.005em}
+.opciones{list-style:none;margin:0;padding:0;border-top:1px solid var(--regla)}
+.opcion{display:grid;grid-template-columns:44px 1fr;gap:10px;width:100%;text-align:left;background:none;border:none;border-bottom:1px solid var(--regla);border-left:4px solid transparent;padding:17px 14px 17px 10px;font-size:17px;line-height:1.5;transition:background .12s}
+.opcion:hover:not(:disabled){background:var(--hueso)}
+.opcion .letra{font:italic 600 21px/1.2 var(--serif);color:var(--rojo)}
+.opcion:disabled{cursor:default}
+.opcion.elegida{background:var(--hueso);border-left-color:var(--tinta)}
+.opcion.correcta{background:var(--verde-tinte);border-left-color:var(--verde)}
+.opcion.correcta .letra{color:var(--verde)}
+.opcion.incorrecta{background:var(--rojo-tinte);border-left-color:var(--rojo)}
+.opcion.apagada{color:var(--gris-claro)}
+.opcion.apagada .letra{color:var(--gris-claro)}
+.ayuda{font:italic 400 17px var(--serif);color:var(--gris);margin:-14px 0 20px}
+.secuencia{list-style:none;margin:0 0 18px;padding:0;border-top:2px solid var(--tinta);counter-reset:s}
+.secuencia li{display:grid;grid-template-columns:44px 1fr;padding:12px 10px;border-bottom:1px solid var(--regla);border-left:4px solid transparent;font-size:16.5px}
+.secuencia li b{font:600 20px/1.2 var(--serif);color:var(--rojo)}
+.secuencia li.ok{background:var(--verde-tinte);border-left-color:var(--verde)}
+.secuencia li.ok b{color:var(--verde)}
+.secuencia li.mal{background:var(--rojo-tinte);border-left-color:var(--rojo)}
+.secuencia .hueco{color:var(--gris-claro);font:italic 400 16px var(--serif);padding:14px 10px;border-bottom:1px dashed var(--regla)}
+.fichas{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.ficha{border:1px solid var(--tinta);background:#fff;padding:9px 14px;font-size:15px}
+.ficha:hover{background:var(--tinta);color:#fff}
+.botonera{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+
+/* Retroalimentación */
+.veredicto{margin:40px 0 0;padding:22px 0 0;border-top:2px solid var(--tinta)}
+.veredicto h3{font:600 34px/1.1 var(--serif);margin:0 0 6px}
+.veredicto h3.ok{color:var(--verde)}
+.veredicto h3.mal{color:var(--rojo)}
+.veredicto .resp-correcta{font:400 18px/1.45 var(--serif);color:var(--tinta);margin:0 0 6px}
+.nota{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin:24px 0 0}
+.nota h4{font:600 12px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--rojo);margin:0 0 8px}
+.nota p{margin:0 0 22px;font-size:16px}
+.nota .recuadro{background:var(--hueso);border-top:3px solid var(--rojo);padding:18px 20px 4px;margin:0 0 22px}
+.orden-ok{margin:4px 0 18px;padding-left:22px;font:400 17px/1.6 var(--serif)}
+.siguiente{display:flex;justify-content:flex-end;margin:10px 0 0}
+
+/* Resultados y listas */
+.lista{list-style:none;margin:0 0 30px;padding:0;border-top:2px solid var(--tinta)}
+.lista details{border-bottom:1px solid var(--regla)}
+.lista summary{display:grid;grid-template-columns:30px 1fr;gap:10px;padding:16px 4px;cursor:pointer;list-style:none;font:400 17px/1.45 var(--serif);color:var(--tinta)}
+.lista summary::-webkit-details-marker{display:none}
+.lista summary:hover{background:var(--hueso)}
+.marca{font:700 16px var(--sans)}
+.marca.ok{color:var(--verde)} .marca.mal{color:var(--rojo)}
+.lista .det{padding:0 4px 18px 44px;font-size:15px}
+.lista .det p{margin:0 0 8px}
+.cifras{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--tinta);margin:0 0 40px}
+.cifras>div{padding:18px 18px 18px 0;border-right:1px solid var(--regla)}
+.cifras>div+div{padding-left:18px}
+.cifras>div:last-child{border-right:none}
+.cifras b{display:block;font:600 clamp(32px,4vw,46px)/1 var(--serif);color:var(--tinta);margin:0 0 8px}
+.cifras b small{font-size:.45em;color:var(--gris);font-weight:400}
+.cifras span{font-size:13px;color:var(--gris);letter-spacing:.02em}
+
+/* Tarjetas */
+.filtros{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 22px}
+.filtros label{font:600 12px var(--sans);letter-spacing:.14em;text-transform:uppercase}
+select{border:none;border-bottom:2px solid var(--tinta);background:transparent;padding:8px 26px 8px 2px;font-size:16px;border-radius:0;max-width:100%}
+.flash{border:1px solid var(--tinta);min-height:320px;padding:34px 34px 28px;display:flex;flex-direction:column;background:#fff}
+.flash.reverso{background:var(--hueso);border-top:4px solid var(--rojo)}
+.flash .f-txt{font:600 clamp(22px,3vw,28px)/1.32 var(--serif);color:var(--tinta)}
+.flash .f-resp{font:600 22px/1.35 var(--serif);color:var(--tinta);margin:0 0 14px}
+.flash p{margin:0 0 10px}
+.flash-nav{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:16px 0}
+.contador{font:italic 400 16px var(--serif);color:var(--gris)}
+
+/* Herramientas */
+.subnav{display:flex;gap:26px;border-bottom:1px solid var(--regla);margin:0 0 30px}
+.subnav button{background:none;border:none;padding:0 0 12px;font:600 17px var(--serif);color:var(--gris);border-bottom:3px solid transparent;margin-bottom:-1px}
+.subnav button[aria-pressed="true"]{color:var(--tinta);border-bottom-color:var(--rojo)}
+.campos{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;margin:0 0 20px}
+.campo label{display:block;font:600 12px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--tinta);margin:0 0 4px}
+.campo select{width:100%}
+.check{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;margin:0 0 26px}
+.check input{margin-top:5px;accent-color:var(--rojo);width:17px;height:17px}
+.salida{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;padding:24px 0;border-top:2px solid var(--tinta);border-bottom:1px solid var(--regla);margin:0 0 28px}
+.salida .monto{font:600 clamp(54px,8vw,84px)/.95 var(--serif);color:var(--rojo);letter-spacing:-.02em}
+.salida .monto small{display:block;font:600 12px var(--sans);letter-spacing:.14em;color:var(--tinta);margin-top:8px}
+.salida p{margin:0;font:400 18px/1.5 var(--serif)}
+.tabla-wrap{overflow-x:auto;margin:0 0 10px}
+table{border-collapse:collapse;width:100%;font-size:14.5px;min-width:580px}
+th,td{padding:11px 10px;text-align:center;border-bottom:1px solid var(--regla)}
+thead th{font:600 11.5px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--tinta);border-bottom:2px solid var(--tinta);vertical-align:bottom}
+td:first-child,th:first-child{text-align:left}
+td{font-family:var(--serif);font-size:16px}
+td:first-child{font-family:var(--sans);font-size:14.5px}
+td.activa{background:var(--rojo);color:#fff;font-weight:700}
+tr.fila-activa td:first-child{color:var(--rojo);font-weight:600}
+.fuente{font:italic 400 15px/1.5 var(--serif);color:var(--gris);margin:6px 0 26px}
+.avisos{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.aviso{border-top:3px solid var(--rojo);background:var(--hueso);padding:18px 20px;font-size:15px}
+.aviso b{display:block;font:600 18px var(--serif);color:var(--tinta);margin:0 0 4px}
+.cronologia{list-style:none;margin:0;padding:0;border-top:2px solid var(--tinta)}
+.hito{border-bottom:1px solid var(--regla)}
+.hito>button{display:grid;grid-template-columns:64px 1fr auto 26px;gap:16px;align-items:center;width:100%;text-align:left;background:none;border:none;padding:18px 6px}
+.hito>button:hover{background:var(--hueso)}
+.h-num{font:600 30px/1 var(--serif);color:var(--rojo)}
+.h-tit{font:600 19px/1.3 var(--serif);color:var(--tinta)}
+.h-term{font:600 12px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--tinta);text-align:right}
+.h-mas{font:400 24px/1 var(--serif);color:var(--rojo);text-align:center}
+.h-det{display:none;padding:0 6px 22px 86px;font-size:16px}
+.h-det p{margin:0 0 8px}
+.hito.abierto .h-det{display:block}
+.vacio{border-top:2px solid var(--tinta);padding:30px 0;font:400 20px/1.5 var(--serif);color:var(--gris)}
+
+/* Panel del docente */
+.controles{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin:0 0 18px}
+.grupos{display:flex;gap:22px}
+.grupos button{background:none;border:none;padding:0 0 8px;font:600 16px var(--serif);color:var(--gris);border-bottom:3px solid transparent}
+.grupos button[aria-pressed="true"]{color:var(--tinta);border-bottom-color:var(--rojo)}
+.tabla-panel{min-width:820px}
+.tabla-panel td{vertical-align:middle;padding:14px 10px}
+.tabla-panel tbody tr.fila{cursor:pointer}
+.tabla-panel tbody tr.fila:hover td{background:var(--hueso)}
+.tabla-panel tr.inactivo td{color:var(--gris-claro)}
+.est-nombre{font:600 17px/1.25 var(--serif);color:var(--tinta);text-align:left}
+.est-nombre small{display:block;font:400 12.5px var(--sans);color:var(--gris)}
+.tira{display:inline-grid;grid-template-columns:repeat(10,11px);gap:3px;vertical-align:middle}
+.tira i{width:11px;height:11px;border:1px solid #CFCFCF}
+.pct{font:600 22px var(--serif);color:var(--rojo);margin-left:10px;vertical-align:middle;display:inline-block;min-width:52px;text-align:right}
+.detalle td{background:var(--hueso);padding:26px 22px !important;text-align:left}
+.detalle-grid{display:grid;grid-template-columns:300px 1fr;gap:44px;align-items:start}
+.detalle h4{font:600 12px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--rojo);margin:0 0 12px}
+.sesiones{width:100%;min-width:0;font-size:14px;margin-top:18px}
+.sesiones td,.sesiones th{padding:7px 6px;font-size:14px}
+.sesiones td{font-family:var(--sans)}
+.grafico svg{width:100%;height:auto;display:block}
+.dificiles{list-style:none;margin:0;padding:0;border-top:2px solid var(--tinta);counter-reset:d}
+.dificiles li{display:grid;grid-template-columns:56px 1fr 120px;gap:16px;align-items:center;padding:16px 4px;border-bottom:1px solid var(--regla)}
+.dificiles .d-num{font:600 30px/1 var(--serif);color:var(--rojo)}
+.dificiles .d-txt{font:400 16.5px/1.45 var(--serif);color:var(--tinta)}
+.dificiles .d-txt small{display:block;font:400 13px var(--sans);color:var(--gris);margin-top:2px}
+.dificiles .d-pct{text-align:right;font:600 22px var(--serif);color:var(--tinta)}
+.dificiles .d-pct small{display:block;font:400 12px var(--sans);color:var(--gris)}
+
+/* Pie */
+footer.pie{background:#151515;color:#BDBDBD;padding:40px 0 46px;font-size:13.5px}
+footer.pie .pie-fila{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+footer.pie b{display:block;font:600 19px var(--serif);color:#fff;margin:0 0 4px}
+footer.pie p{margin:0 0 6px;max-width:560px}
+.pie-marca{display:flex;gap:18px;align-items:flex-start;max-width:680px}
+.pie-logo{flex:none;width:64px;height:64px}
+.vigilada{color:#8E8E8E;font-size:12.5px;letter-spacing:.04em;margin:0 0 12px !important}
+.pie-fuentes{color:#8E8E8E}
+.pie-enlace{color:#fff;font-weight:600;text-decoration:none;border-bottom:2px solid var(--rojo);padding-bottom:1px}
+.pie-enlace:hover .flecha{transform:translateX(4px)}
+.pie-enlaces{display:flex;flex-wrap:wrap;gap:10px 26px}
+.enlace-ext{color:var(--tinta);font-weight:600;text-decoration:none;border-bottom:2px solid var(--rojo);font-size:15px}
+.enlace-ext:hover .flecha{transform:translateX(4px)}
+.jurisprudencia{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:center}
+.tarjeta-ext{display:flex;flex-direction:column;gap:8px;padding:26px 28px;background:#fff;border:1px solid var(--tinta);border-top:4px solid var(--rojo);color:var(--tinta);text-decoration:none;transition:background .15s}
+.tarjeta-ext:hover{background:var(--tinta);color:#fff}
+.tarjeta-ext:hover .ceja{color:#BDBDBD}
+.tarjeta-ext:hover .flecha{transform:translateX(5px)}
+.tarjeta-ext b{font:600 26px/1.15 var(--serif)}
+.ext-url{font-size:14px;color:inherit;opacity:.75}
+footer.pie button{background:none;border:none;padding:0;color:#fff;text-decoration:underline;font-size:13.5px}
+
+@media (max-width:860px){
+  .ingreso,.mi-avance,.detalle-grid,.jurisprudencia{grid-template-columns:1fr;gap:34px}
+  .nota,.avisos{grid-template-columns:1fr;gap:0}
+  .avisos{gap:16px}
+  .est{grid-template-columns:56px 1fr 22px;gap:12px}
+  .est-num{font-size:34px}
+  .est-estado{grid-column:2/3}
+  .est .flecha{grid-row:1;grid-column:3}
+  .cifras{grid-template-columns:1fr 1fr}
+  .cifras>div:nth-child(2){border-right:none}
+  .cifras>div:nth-child(3){padding-left:0}
+  .cifras>div:nth-child(n+3){border-top:1px solid var(--regla)}
+}
+@media (max-width:560px){
+  .contenedor{padding:0 16px}
+  .banda{padding:38px 0}
+  .quien b{max-width:130px}
+  .marca-txt b{font-size:15px}
+  .marca-txt span{display:none}
+  .opcion{font-size:16px;grid-template-columns:34px 1fr}
+  .hito>button{grid-template-columns:42px 1fr 22px}
+  .h-term{grid-column:2;grid-row:2;text-align:left}
+  .h-mas{grid-row:1;grid-column:3}
+  .h-det{padding-left:64px}
+  .flash{padding:24px 20px}
+  .salida{grid-template-columns:1fr;gap:10px}
+  .dificiles li{grid-template-columns:40px 1fr;gap:10px}
+  .dificiles .d-pct{grid-column:2;text-align:left}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ufps-simbolo" viewBox="0 0 865 865"><rect width="865" height="865" fill="#E2021A"/><path fill="#fff" d="M52,26 L183,26 L183,288 L287,288 L287,26 L419,26 L419,419 L52,419 Z"/><path fill="#E2021A" d="M78,52 L156,52 L156,314 L314,314 L314,52 L392,52 L392,392 L78,392 Z"/><path fill="#fff" d="M445,26 L811,26 L811,157 L576,157 L576,210 L760,210 L760,340 L576,340 L576,419 L445,419 Z"/><path fill="#E2021A" d="M471,52 L785,52 L785,130 L550,130 L550,236 L733,236 L733,314 L550,314 L550,392 L471,392 Z"/><path fill="#fff" d="M52,445 L419,445 L419,734 L184,734 L184,837 L52,837 Z"/><path fill="#E2021A" d="M78,471 L392,471 L392,706 L156,706 L156,811 L78,811 Z"/><path fill="#fff" d="M156,523 L314,523 L314,655 L156,655 Z"/><path fill="#E2021A" d="M184,550 L287,550 L287,628 L184,628 Z"/><path fill="#fff" d="M445,445 L811,445 L811,549 L576,549 L576,602 L811,602 L811,837 L445,837 L445,734 L707,734 L707,706 L445,706 Z"/><path fill="#E2021A" d="M471,471 L785,471 L785,523 L550,523 L550,629 L785,629 L785,811 L471,811 L471,760 L733,760 L733,680 L471,680 Z"/></symbol></svg>
+<div class="franja"></div>
+<header class="cab">
+  <div class="contenedor">
+    <div class="cab-fila">
+      <a class="marca" href="https://ww2.ufps.edu.co/" target="_blank" rel="noopener" title="Ir a la página de la Universidad Francisco de Paula Santander">
+        <svg class="logo" aria-hidden="true"><use href="#ufps-simbolo"/></svg>
+        <span class="marca-txt">
+          <b>Universidad Francisco de Paula Santander</b>
+          <span>Derecho Contencioso Administrativo · 1351902</span>
+        </span>
+      </a>
+      <div class="quien" id="quien"></div>
+    </div>
+    <nav class="menu" id="menu" aria-label="Secciones"></nav>
+  </div>
+</header>
+<main id="app"></main>
+<footer class="pie">
+  <div class="contenedor pie-fila">
+    <div class="pie-marca">
+      <svg class="pie-logo" role="img" aria-label="Universidad Francisco de Paula Santander"><use href="#ufps-simbolo"/></svg>
+      <div>
+        <b>Universidad Francisco de Paula Santander</b>
+        <p class="vigilada">Vigilada Mineducación</p>
+        <p>100 preguntas preparatorias para examen final · Derecho Contencioso Administrativo · 2026‑2</p>
+        <p>Prof. Carlos Arturo Ramos Mejía · Magíster en Derecho Constitucional · Especialista en Negociación</p>
+        <p class="pie-enlaces"><a class="pie-enlace" href="https://ww2.ufps.edu.co/" target="_blank" rel="noopener">Visitar la página de la Universidad <span class="flecha">→</span></a><a class="pie-enlace" href="https://consejodeestado.gov.co/buscador-de-jurisprudencia2/index.htm" target="_blank" rel="noopener">Relatoría del Consejo de Estado <span class="flecha">→</span></a></p>
+        <p class="pie-fuentes">Contenido tomado de la base de fuentes verificadas del curso (31 de agosto de 2026) y de la sentencia T-671 de 2017.</p>
+      </div>
+    </div>
+    <div id="pie-demo"></div>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   CONFIGURACIÓN
+   ENDPOINT vacío = modo demo: todo se guarda en este navegador.
+   Con la URL del servidor (Google Apps Script) se activa el
+   registro real y el panel del docente lee la hoja de cálculo.
+   ============================================================ */
+const CONFIG = { ENDPOINT: "", TOTAL: 100 };
+const MODO_DEMO = !CONFIG.ENDPOINT;
+
+/* ===================== CONTENIDO ===================== */
+const ESTACIONES = [
+  {id:1, titulo:"La jurisdicción", temas:"Objeto, cláusula general y exclusiones (arts. 103 a 105)"},
+  {id:2, titulo:"Nulidad y nulidad y restablecimiento", temas:"Arts. 137 y 138, causales de nulidad y lesividad"},
+  {id:3, titulo:"Reparación directa y controversias contractuales", temas:"Arts. 140 y 141, títulos de imputación y equilibrio económico"},
+  {id:4, titulo:"Los demás medios de control", temas:"Electoral, repetición, grupo, cumplimiento y control inmediato de legalidad"},
+  {id:5, titulo:"Caducidad y conciliación", temas:"Art. 164 del CPACA y Ley 2220 de 2022"},
+  {id:6, titulo:"Competencia y cuantía", temas:"Arts. 149 a 158, reformados por la Ley 2080 de 2021"},
+  {id:7, titulo:"Demanda, admisión y cautelares", temas:"Arts. 162, 169 a 171 y 229 a 241"},
+  {id:8, titulo:"Contestación, excepciones y audiencia inicial", temas:"Arts. 172, 175, 180 y 182A"},
+  {id:9, titulo:"Pruebas, alegaciones, sentencia y recursos", temas:"Arts. 181, 182, 211 a 222, 243 y 247"},
+  {id:10, titulo:"Cuánto vale el daño: sentencias hito", temas:"Unificaciones de 2014, 2021 y 2025 sobre perjuicios"}
+];
+
+const PREGUNTAS = /*INICIO_PREGUNTAS*/[{"id":"2-1","est":2,"nivel":"Caso","tipo":"opcion","enunciado":"Una veeduría ciudadana de Cúcuta pide únicamente que se anule un decreto municipal de carácter general que modificó el Plan de Ordenamiento Territorial. No pide indemnización ni restablecimiento de ningún derecho. ¿Qué medio de control usa y hasta cuándo puede demandar?","opciones":["Nulidad (art. 137), en cualquier tiempo.","Nulidad y restablecimiento del derecho (art. 138), dentro de los cuatro meses siguientes a la publicación.","Nulidad (art. 137), dentro de los dos años siguientes a la publicación.","Protección de los derechos e intereses colectivos, porque el POT afecta a toda la ciudad."],"correcta":0,"porque":"Quien solo busca la legalidad en abstracto de un acto general acude al medio de nulidad. El art. 164.1.a permite presentarla en cualquier tiempo, porque no hay un derecho subjetivo que restablecer.","fundamento":"CPACA, arts. 137 y 164.1.a (la Ley 2080 de 2021 no los modificó).","trampa":"Asociar todo acto administrativo con los cuatro meses. Ese término es de la nulidad y restablecimiento (art. 164.2.d). Y en el medio de protección de derechos colectivos el juez no puede anular el acto (art. 144).","masAlla":"Si de la demanda se desprende que en realidad se busca el restablecimiento de un derecho, el juez la tramita como nulidad y restablecimiento (art. 137, parágrafo). Lea la sentencia de Sala Plena de 4 de marzo de 2003, IJ-030, sobre móviles y finalidades. Circula mal citada como IJ-025."},{"id":"3-1","est":3,"nivel":"Intermedia","tipo":"opcion","enunciado":"La entidad declara, mediante resolución, la caducidad de un contrato de obra. El contratista quiere demandarla. ¿Qué medio de control procede y cuál es el término?","opciones":["Nulidad y restablecimiento del derecho, cuatro meses.","Controversias contractuales (art. 141), dos años.","Reparación directa, dos años desde la ocurrencia del daño.","Nulidad simple, en cualquier tiempo."],"correcta":1,"porque":"Los actos contractuales (caducidad, terminación, modificación o interpretación unilateral, multas, liquidación unilateral) se atacan con controversias contractuales: el art. 141 permite pedir su nulidad dentro de ese mismo medio. El término es de dos años (art. 164.2.j).","fundamento":"CPACA, arts. 141 y 164.2.j; Ley 80 de 1993, art. 77.","trampa":"Usar la nulidad y restablecimiento porque se trata de un acto administrativo. Los cuatro meses rigen para los actos previos a la celebración del contrato (art. 164.2.c), no para los contractuales.","masAlla":"Si hubo liquidación, aunque haya sido tardía, el término se cuenta desde ella; el apartado v) del art. 164.2.j es residual (unificación de 1 de agosto de 2019, exp. 62009, Consorcio Estación 2013 c. Metroplús). Y recuerde: el art. 61 de la Ley 80 está derogado; la liquidación unilateral está hoy en el art. 11 de la Ley 1150 de 2007."},{"id":"3-2","est":3,"nivel":"Caso","tipo":"opcion","etiqueta":"La sentencia","corto":"«El Pájaro» de Botero","contexto":"En 1995 estalló una bomba en la escultura «El Pájaro», de Botero, en el Parque San Antonio de Medellín. Las víctimas demandaron a la Nación en reparación directa. El atentado no iba dirigido contra ninguna institución ni funcionario del Estado. El Consejo de Estado negó las pretensiones: ninguno de los títulos de imputación permitía atribuirle el daño al Estado.","cita":"Consejo de Estado, Sección Tercera, sentencia de 6 de junio de 2013, rad. 05001-23-31-000-1997-01432-01 (26011).","enunciado":"Con lo visto en clase sobre los títulos de imputación, ¿por qué no prosperó la demanda?","opciones":["Porque el Estado nunca responde por los hechos de terceros, aunque sean actos terroristas.","Porque el daño no le era imputable al Estado: no había falla del servicio probada, y para atribuirle el hecho violento de un tercero se requiere, en principio, que el ataque se dirija contra una institución militar o policiva o contra un funcionario representativo del Estado.","Porque el daño especial solo procede cuando el Estado actúa de manera ilícita.","Porque las víctimas de un atentado deben acudir a la acción de grupo y no a la reparación directa."],"correcta":1,"porque":"Ser víctima no basta: el daño debe poder imputarse al Estado. No había una falla del servicio probada. Y la Sala recordó que, para atribuirle el hecho violento de un tercero, «en principio, se requiere que haya sido dirigido contra una institución militar o policiva, o un funcionario representativo del Estado». Una escultura en un parque no lo era.","fundamento":"Constitución, art. 90; CPACA, art. 140. Consejo de Estado, Sección Tercera, 6 de junio de 2013, exp. 26011.","trampa":"Concluir que el Estado nunca responde por hechos de terceros (opción A). Sí responde cuando el daño le es imputable, por ejemplo si omitió una protección exigible o si el ataque se dirigía contra él. Y el daño especial nace precisamente de una actuación lícita del Estado (opción C).","masAlla":"Compárelo con la toma de Silvia (Cauca), unificación de 19 de abril de 2012, exp. 21515, donde el ataque sí iba contra el Estado y se condenó por daño especial. ¿Qué cambia entre los dos casos? Ese contraste es el que debe saber explicar."},{"id":"5-1","est":5,"nivel":"Caso","tipo":"opcion","enunciado":"En 2019 la UGPP negó a Pedro, exservidor público, la reliquidación de su pensión. Pedro demanda en noviembre de 2026 y la entidad propone la excepción de caducidad. ¿Prospera?","opciones":["Sí: vencieron los cuatro meses de la nulidad y restablecimiento.","Sí: el término máximo para cualquier demanda es de dos años.","No: contra los actos que reconocen o niegan prestaciones periódicas se puede demandar en cualquier tiempo.","No, pero solo porque la UGPP no notificó en debida forma."],"correcta":2,"porque":"El art. 164.1.c permite demandar en cualquier tiempo los actos que reconozcan o nieguen, total o parcialmente, prestaciones periódicas. La pensión es la prestación periódica por excelencia.","fundamento":"CPACA, art. 164.1.c (la Ley 2080 de 2021 no lo modificó).","trampa":"Aplicar los cuatro meses de la nulidad y restablecimiento sin mirar primero el numeral 1 del art. 164, que enumera los casos en que se puede demandar «en cualquier tiempo».","masAlla":"Que no haya caducidad no significa que se recupere todo: las mesadas antiguas pueden verse afectadas por la prescripción, que es otra figura. Y la misma norma advierte que no se recuperan las prestaciones pagadas a particulares de buena fe."},{"id":"5-2","est":5,"nivel":"Intermedia","tipo":"opcion","enunciado":"Faltando diez días para que caduque una nulidad y restablecimiento, el abogado radica la solicitud de conciliación ante la Procuraduría. En la audiencia, las partes acuerdan prorrogarla un mes para estudiar una fórmula. ¿Qué pasa con la caducidad durante esa prórroga?","opciones":["Sigue suspendida, porque el trámite conciliatorio no ha terminado.","Vuelve a correr: en la prórroga acordada por las partes no opera la suspensión.","Se interrumpe y el término empieza de cero.","Queda suspendida hasta por seis meses."],"correcta":1,"porque":"La solicitud suspende la caducidad hasta que se expida la constancia, se impruebe el acuerdo o venzan tres meses, lo primero que ocurra; una sola vez y de forma improrrogable. El parágrafo del art. 96 aclara que si las partes prorrogan la audiencia de común acuerdo, en esa prórroga no opera la suspensión. Con diez días de margen, la demanda puede caducar mientras se negocia.","fundamento":"Ley 2220 de 2022, arts. 92 y 96; CPACA, art. 161.1.","trampa":"Creer que la suspensión dura todo lo que dure la conciliación. Es la causa más frecuente de demandas caducadas.","masAlla":"No son conciliables (art. 90 de la Ley 2220): los asuntos tributarios, los ejecutivos contractuales, la acción caducada, la nulidad y restablecimiento sin agotar la vía administrativa y el acto obtenido por medios fraudulentos."},{"id":"5-3","est":5,"nivel":"Básica","tipo":"opcion","enunciado":"Verdadero o falso: la conciliación extrajudicial como requisito de procedibilidad en lo contencioso administrativo se rige por la Ley 640 de 2001.","opciones":["Verdadero","Falso"],"correcta":1,"porque":"El art. 146 de la Ley 2220 de 2022 (Estatuto de Conciliación) derogó íntegramente la Ley 640 de 2001. Hoy el requisito está en el art. 92 de la Ley 2220 y en el art. 161.1 del CPACA.","fundamento":"Ley 2220 de 2022, arts. 92 y 146; CPACA, art. 161.1, modificado por la Ley 2080 de 2021.","trampa":"Estudiar con manuales anteriores a 2022. En un examen o en una demanda, citar la Ley 640 delata un estudio desactualizado.","masAlla":"Punto abierto para el debate: la jurisprudencia no ha resuelto cómo se armonizan los casos en que el art. 161.1 hace facultativa la conciliación con la Ley 2220."},{"id":"8-1","est":8,"nivel":"Intermedia","tipo":"ordenar","enunciado":"Ordene las etapas del proceso ordinario desde que se presenta la demanda.","items":["Admisión de la demanda","Notificación electrónica del auto admisorio","Traslado de 30 días para contestar","Excepciones previas resueltas por escrito","Audiencia inicial","Audiencia de pruebas","Audiencia de alegaciones y juzgamiento"],"porque":"Admisión, inadmisión (diez días para corregir) o rechazo. Notificación electrónica: se entiende surtida dos días hábiles después del envío. Traslado de 30 días. Excepciones previas por escrito, con traslado de tres días, antes de la audiencia. Audiencia inicial dentro del mes siguiente al vencimiento del traslado. Audiencia de pruebas. Alegaciones y juzgamiento, con 20 minutos por interviniente.","fundamento":"CPACA, arts. 170, 171, 172, 175 (par. 2), 179, 180, 181, 182 y 199, con la reforma de la Ley 2080 de 2021.","trampa":"Poner las excepciones previas dentro de la audiencia inicial, como antes de 2021. Hoy solo llegan a la audiencia las que requieren pruebas (art. 180.6).","masAlla":"Si no hay pruebas que practicar o se da alguno de los supuestos del art. 182A, el juez puede dictar sentencia anticipada y saltarse etapas. Mire el «Reloj del proceso» en Herramientas."},{"id":"8-2","est":8,"nivel":"Caso","tipo":"opcion","enunciado":"El juzgado envía el auto admisorio al buzón de notificaciones judiciales de la entidad el lunes 2 de marzo de 2026. ¿Desde qué día corre el traslado de 30 días para contestar?","opciones":["Desde el lunes 2 de marzo, día del envío.","Desde el martes 3 de marzo, día siguiente al envío.","Desde el miércoles 4 de marzo.","Desde el jueves 5 de marzo."],"correcta":3,"porque":"La notificación personal electrónica se entiende realizada cuando transcurren los dos días hábiles siguientes al envío (martes 3 y miércoles 4). El término empieza a correr el día siguiente al de la notificación: el jueves 5 de marzo.","fundamento":"CPACA, arts. 172 y 199, este último modificado por la Ley 2080 de 2021.","trampa":"Contar desde el envío, o empezar el mismo día en que se entiende surtida la notificación. Son dos pasos: dos días hábiles para que se entienda notificada y el término desde el día siguiente.","masAlla":"Los 30 días son hábiles. Para fijar el último día hay que descontar los fines de semana, los festivos y los días en que no corren términos judiciales."},{"id":"8-3","est":8,"nivel":"Intermedia","tipo":"opcion","enunciado":"Bajo la Ley 2080 de 2021, la entidad demandada propone la excepción de ineptitud de la demanda por falta de requisitos formales y la de caducidad. ¿Cómo se resuelven?","opciones":["Ambas en la audiencia inicial, como siempre.","La ineptitud, por escrito antes de la audiencia inicial; la caducidad, si está probada, mediante sentencia anticipada.","Ambas en la sentencia que pone fin al proceso.","Ambas por auto escrito antes de la audiencia inicial."],"correcta":1,"porque":"El parágrafo 2 del art. 175 remite a los arts. 100 a 102 del CGP: las excepciones previas, como la ineptitud de la demanda, se deciden por escrito antes de la audiencia inicial. Las llamadas mixtas (cosa juzgada, caducidad, transacción, conciliación, falta manifiesta de legitimación y prescripción extintiva) se declaran por sentencia anticipada cuando están probadas (art. 182A.3).","fundamento":"CPACA, arts. 175 (par. 2), 180.6 y 182A, con la reforma de la Ley 2080 de 2021; CGP, arts. 100 a 102.","trampa":"Pensar que todo se decide en la audiencia inicial (régimen anterior) o que la caducidad se resuelve por auto. Como se decide por sentencia, cambia el régimen de recursos.","masAlla":"Solo llegan a la audiencia inicial las excepciones previas que requirieron práctica de pruebas (art. 180.6)."},{"id":"10-1","est":10,"nivel":"Caso","tipo":"opcion","etiqueta":"La regla","corto":"Daño moral por muerte","contexto":"Las unificaciones de 28 de agosto de 2014 tasan el daño moral por muerte en cinco niveles, según la cercanía con la víctima: nivel 1, relaciones conyugales y paterno-filiales (100 SMLMV); nivel 2, segundo grado de consanguinidad o civil (50); nivel 3, tercer grado (35); nivel 4, cuarto grado (25); nivel 5, relaciones no familiares o terceros damnificados (15).","cita":"Consejo de Estado, Sección Tercera, Sala Plena, unificaciones de 28 de agosto de 2014 (exps. 26251 y 27709).","enunciado":"Andrés muere por una falla del servicio. Demandan su madre, su hermano y su primo hermano, que probó la relación afectiva. ¿Cuánto corresponde a cada uno?","opciones":["Madre 100, hermano 50 y primo 25 SMLMV.","Madre 100, hermano 100 y primo 50 SMLMV.","Madre 100, hermano 50 y primo 35 SMLMV.","Madre 100 y hermano 50 SMLMV; el primo no tiene derecho."],"correcta":0,"porque":"Todo depende de contar bien el grado. La madre está en primer grado (nivel 1) y el hermano en segundo (nivel 2). Para el primo se sube hasta el ancestro común y se baja: de Andrés a su padre, al abuelo, al tío y al primo. Son cuatro grados: nivel 4.","fundamento":"Consejo de Estado, Sección Tercera, Sala Plena, unificaciones de 28 de agosto de 2014 (exps. 26251 y 27709).","trampa":"Ubicar al primo en el tercer grado (35), que es el de tíos y sobrinos. O pensar que queda por fuera (opción D): incluso quien no es pariente puede reclamar en el nivel 5 si prueba la relación afectiva.","masAlla":"Los montos son referentes, no una tarifa: el juez los motiva según lo probado. Practique con el «Tasador de daño moral» en Herramientas. ¿Cambiaría algo si el primo no hubiera probado la relación afectiva?"},{"id":"10-2","est":10,"nivel":"Caso","tipo":"opcion","etiqueta":"La sentencia","corto":"San José de Apartadó","contexto":"En la unificación de San José de Apartadó, la Sección Tercera admitió que, en graves violaciones de derechos humanos o infracciones al DIH, el daño moral supere los topes ordinarios, sin pasar del triple, siempre que se pruebe una mayor intensidad y gravedad del daño y el juez motive el monto.","cita":"Consejo de Estado, Sección Tercera, Sala Plena, unificación de 28 de agosto de 2014, rad. 05001-23-25-000-1999-01063-01 (32988), C.P. Ramiro de Jesús Pazos Guerrero.","enunciado":"¿Qué justifica superar el tope en esos casos, y por qué no se hace de manera automática?","opciones":["La indemnización se vuelve una sanción contra el Estado; por eso basta con probar la gravedad de la conducta.","La reparación integral: el sufrimiento que deja una grave violación puede exceder lo que cubre el tope ordinario. Como no se presume, debe probarse, y el monto debe motivarse.","La necesidad de igualar lo que pagaría la Corte Interamericana, que siempre reconoce montos mayores.","Que el tope de 100 SMLMV solo rige para muertes accidentales."],"correcta":1,"porque":"La regla responde a la reparación integral: cuando el daño proviene de una grave violación, el sufrimiento puede ser más intenso que el que mide la tabla. Pero la tabla sigue siendo el punto de partida. Por eso el exceso se prueba, se motiva y no puede pasar del triple.","fundamento":"Consejo de Estado, Sección Tercera, Sala Plena, unificación de 28 de agosto de 2014, exp. 32988; Constitución, art. 90.","trampa":"Ver la indemnización como un castigo (opción A). La indemnización repara el daño; no sanciona la conducta. Por eso lo decisivo es la mayor intensidad del daño, que debe probarse.","masAlla":"La misma sentencia ordenó medidas no pecuniarias de reparación integral. Si la madre de una víctima de ejecución extrajudicial pide 300 SMLMV, ¿qué tendría que probar? Al buscar la sentencia, use el número interno 32988: el nombre del archivo en el servidor dice 00163."},{"id":"10-3","est":10,"nivel":"Intermedia","tipo":"opcion","etiqueta":"La regla","corto":"Daño a la salud","contexto":"Las unificaciones de 2014 reconocen el daño a la salud solo a la víctima directa, con un tope excepcional de 400 SMLMV. Los familiares no lo reclaman: para ellos está el daño moral.","cita":"Consejo de Estado, Sección Tercera, Sala Plena, unificaciones de 28 de agosto de 2014, entre ellas la del exp. 28804 (muerte fetal, Hospital de Lorica).","enunciado":"¿Por qué los familiares de la víctima no pueden reclamar daño a la salud?","opciones":["Porque los familiares ya reciben la pensión de la víctima.","Para reducir el costo fiscal de las condenas contra el Estado.","Porque el daño a la salud indemniza la afectación psicofísica de quien sufrió la lesión; los familiares no la padecen en su cuerpo, y su dolor se repara como daño moral.","Porque el daño a la salud exige un dictamen de pérdida de capacidad laboral que solo tiene la víctima."],"correcta":2,"porque":"Cada rubro repara algo distinto. El daño a la salud mira la integridad psicofísica de la persona lesionada; el daño moral, la aflicción. Los familiares sufren aflicción, no la lesión: por eso reclaman daño moral.","fundamento":"Consejo de Estado, Sección Tercera, Sala Plena, unificaciones de 28 de agosto de 2014 (entre ellas, exp. 28804).","trampa":"Creer que el dictamen de pérdida de capacidad laboral funciona como tarifa legal (opción D). La gravedad se determina con todo lo probado en el proceso (T-671 de 2017).","masAlla":"El daño a la salud tampoco se acumula con la afectación de bienes constitucionalmente protegidos, que es excepcional y llega hasta 100 SMLMV. ¿Por qué cree que la Sala impidió sumarlos?"},{"id":"10-4","est":10,"nivel":"Intermedia","tipo":"opcion","etiqueta":"Las sentencias","corto":"Tabla de privación injusta","contexto":"En 2014 el Consejo de Estado fijó una tabla de daño moral por privación injusta de la libertad (exp. 36149). En 2021 la sustituyó con una nueva unificación (exp. 46681).","cita":"Consejo de Estado, Sección Tercera, Sala Plena, sentencia de 29 de noviembre de 2021, rad. 18001-23-31-000-2006-00178-01 (46681), C.P. Martín Bermúdez Muñoz.","enunciado":"En 2026 un abogado funda sus pretensiones de daño moral en la tabla de 2014. ¿Qué problema tiene su demanda?","opciones":["Ninguno: una sentencia de unificación nunca pierde vigencia.","Se apoya en una regla sustituida: el juez aplicará la unificación vigente y el cálculo de la demanda quedará sin sustento.","La demanda será rechazada de plano por citar mal la jurisprudencia.","Ninguno: el juez puede escoger la tabla que prefiera."],"correcta":1,"porque":"Una unificación posterior desplaza a la anterior. El juez debe aplicar la regla vigente, de modo que pedir con la tabla de 2014 deja la pretensión mal fundada.","fundamento":"Consejo de Estado, Sección Tercera, Sala Plena, 29 de noviembre de 2021, exp. 46681, que sustituyó la tabla del exp. 36149 de 2014.","trampa":"Creer que un error de cita lleva al rechazo de la demanda (opción C). El rechazo tiene causales propias (art. 169 del CPACA). Aquí el problema es de fondo: la pretensión queda sin respaldo.","masAlla":"En el mismo tema hay un caso más grave: la unificación de 15 de agosto de 2018 (exp. 46947) fue dejada sin efectos por tutela, y la Corte Constitucional lo confirmó en la SU-363 de 2021. Antes de citar una tabla, verifique que siga vigente."},{"id":"10-5","est":10,"nivel":"Caso","tipo":"opcion","etiqueta":"La sentencia","corto":"Lucro cesante y pensión de invalidez","contexto":"Un soldado profesional quedó inválido al pisar una mina antipersonal y recibe pensión de invalidez. En la reparación directa, la Nación pidió descontar la pensión del lucro cesante. El Consejo de Estado unificó: el lucro cesante es acumulable con la pensión de invalidez, sin descuento ni exclusión.","cita":"Consejo de Estado, Sección Tercera, unificación de 26 de noviembre de 2025, rad. 25000-23-36-000-2017-00011-01 (66841), C.P. María Adriana Marín.","enunciado":"¿Por qué recibir las dos no es una doble indemnización?","opciones":["Porque los soldados profesionales tienen un régimen especial que les permite acumularlo todo.","Porque la pensión siempre es inferior al salario que el soldado dejó de recibir.","Porque la indemnización tiene una función sancionatoria contra el Estado.","Porque tienen causas y fuentes distintas: la pensión no tiene carácter indemnizatorio y no hay subrogación."],"correcta":3,"porque":"Solo hay doble indemnización cuando dos pagos reparan el mismo daño por la misma causa. La pensión nace del régimen prestacional; la indemnización, de la responsabilidad del art. 90. La pensión no repara el daño y no hay subrogación.","fundamento":"Consejo de Estado, Sección Tercera, unificación de 26 de noviembre de 2025, exp. 66841; Constitución, art. 90.","trampa":"Aplicar mecánicamente la prohibición de la doble indemnización, o reducir el problema a montos (opción B). La pregunta es por la causa y la fuente de cada pago.","masAlla":"La regla se fijó para miembros voluntarios y profesionales de la Fuerza Pública; no la extienda a otros casos sin argumentarlo. Los salvamentos de voto (Yepes Corrales, Franco Victoria y Polidura Castillo) sirven para el debate."}]/*FIN_PREGUNTAS*/;
+
+/* Daño moral (SMLMV). Lesiones: T-671 de 2017, párr. 46, que transcribe la unificación de 2014 (exp. 31172).
+   La fila superior coincide con la tabla de muerte (exps. 26251 y 27709): 100/50/35/25/15. */
+const NIVELES = ["Nivel 1 · Víctima directa y relaciones conyugales y paterno-filiales","Nivel 2 · Segundo grado (abuelos, hermanos y nietos)","Nivel 3 · Tercer grado de consanguinidad o civil","Nivel 4 · Cuarto grado de consanguinidad o civil","Nivel 5 · Relaciones no familiares (terceros damnificados)"];
+const NIVELES_MUERTE = ["Nivel 1 · Cónyuge o compañero permanente, padres e hijos", NIVELES[1], NIVELES[2], NIVELES[3], NIVELES[4]];
+const LESIONES = [
+  {g:"Igual o superior al 50 %", v:[100,50,35,25,15]},
+  {g:"Del 40 % al 50 %", v:[80,40,28,20,12]},
+  {g:"Del 30 % al 40 %", v:[60,30,21,15,9]},
+  {g:"Del 20 % al 30 %", v:[40,20,14,10,6]},
+  {g:"Del 10 % al 20 %", v:[20,10,7,5,3]},
+  {g:"Del 1 % al 10 %", v:[10,5,3.5,2.5,1.5]}
+];
+const RELOJ = [
+  {t:"Conciliación extrajudicial", term:"Suspende hasta 3 meses", d:"Requisito de procedibilidad cuando el asunto es conciliable. La solicitud suspende la caducidad hasta la constancia, la improbación del acuerdo o el vencimiento de tres meses, lo primero que ocurra; una sola vez. En la prórroga acordada por las partes no opera la suspensión.", f:"Ley 2220 de 2022, arts. 92 y 96; CPACA, art. 161.1."},
+  {t:"Demanda", term:"Dentro de la caducidad", d:"Nulidad: en cualquier tiempo. Nulidad y restablecimiento: 4 meses. Reparación directa y controversias contractuales: 2 años. Con la demanda se envía copia electrónica al demandado; si no se acredita, se inadmite.", f:"CPACA, arts. 162.8 y 164."},
+  {t:"Admisión, inadmisión o rechazo", term:"10 días para corregir", d:"Si la demanda no reúne los requisitos se inadmite y el demandante tiene diez días para corregirla; si no lo hace, se rechaza. Al subsanar se repite el deber de envío electrónico.", f:"CPACA, arts. 169, 170 y 171."},
+  {t:"Notificación electrónica", term:"+2 días hábiles", d:"La notificación personal se entiende realizada cuando transcurren dos días hábiles después del envío del mensaje; los términos corren desde el día siguiente.", f:"CPACA, art. 199, modificado por la Ley 2080 de 2021."},
+  {t:"Traslado de la demanda", term:"30 días", d:"Dentro del traslado se contesta, se proponen excepciones, se piden pruebas, se llama en garantía y, si es el caso, se presenta demanda de reconvención. La entidad aporta el expediente administrativo.", f:"CPACA, arts. 172 y 175."},
+  {t:"Excepciones previas", term:"Traslado de 3 días", d:"Se resuelven por escrito y antes de la audiencia inicial, con las reglas del CGP. Solo llegan a la audiencia las que requirieron pruebas. Las mixtas, si están probadas, se declaran por sentencia anticipada.", f:"CPACA, arts. 175 (par. 2), 180.6 y 182A; CGP, arts. 100 a 102."},
+  {t:"Audiencia inicial", term:"Dentro del mes siguiente", d:"Se cita dentro del mes siguiente al vencimiento del traslado. Saneamiento, excepciones pendientes, fijación del litigio, posibilidad de conciliación, medidas cautelares y decreto de pruebas. Fija la audiencia de pruebas dentro de los 40 días siguientes.", f:"CPACA, art. 180."},
+  {t:"Audiencia de pruebas", term:"Máximo 15 días", d:"Se practican las pruebas decretadas. Al terminar, se fija la audiencia de alegaciones dentro de los 20 días siguientes, o se ordenan alegatos escritos en 10 días y sentencia en 20.", f:"CPACA, art. 181."},
+  {t:"Alegaciones y juzgamiento", term:"20 min por interviniente", d:"Alegatos orales. Sentencia oral; o sentido del fallo y sentencia escrita en 10 días; o sentencia escrita en 30 días.", f:"CPACA, art. 182."},
+  {t:"Apelación de la sentencia", term:"10 días", d:"Se interpone y se sustenta dentro de los 10 días siguientes ante el juez que dictó la sentencia.", f:"CPACA, art. 247, modificado por la Ley 2080 de 2021."}
+];
+
+/* ===================== ALMACENAMIENTO ===================== */
+const leer = k => { try{ return JSON.parse(localStorage.getItem(k)); }catch(e){ return null; } };
+const escribir = (k,v) => { try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} };
+const K_USUARIO = "cca100-usuario", K_BITACORA = "cca100-bitacora";
+const kEstado = c => "cca100-estado-" + c;
+const kCola = c => "cca100-cola-" + c;
+
+let usuario = leer(K_USUARIO);
+let estado = usuario ? (leer(kEstado(usuario.correo)) || {q:{}}) : {q:{}};
+const SESION = Date.now().toString(36) + Math.random().toString(36).slice(2,6);
+
+function guardarEstado(){ if(usuario) escribir(kEstado(usuario.correo), estado); }
+const registro = id => estado.q[id] || {ultima:null, racha:0, intentos:0, repaso:false};
+const intentosTotales = s => Object.values((s && s.q) || {}).reduce((a,r) => a + (r.intentos||0), 0);
+const dominadaEn = (s,id) => { const r = s.q[id]; return !!(r && r.ultima === true && !r.repaso); };
+const dominada = id => dominadaEn(estado, id);
+const enRepaso = () => PREGUNTAS.filter(p => estado.q[p.id] && estado.q[p.id].repaso);
+const pregDe = e => PREGUNTAS.filter(p => p.est === e);
+const avanceDe = s => Math.round(PREGUNTAS.filter(p => dominadaEn(s,p.id)).length / CONFIG.TOTAL * 100);
+const avance = () => avanceDe(estado);
+function avanceEst(e, s=estado){ const ps = pregDe(e); const d = ps.filter(p => dominadaEn(s,p.id)).length; return {total:ps.length, dom:d, ok: ps.length>0 && d/ps.length >= 0.8}; }
+
+function registrar(id, ok, modo){
+  const r = registro(id);
+  r.intentos++; r.ultima = ok;
+  if(ok){ r.racha++; if(r.repaso && r.racha >= 2) r.repaso = false; }
+  else { r.racha = 0; r.repaso = true; }
+  estado.q[id] = r; guardarEstado();
+  evento("respuesta", {pregunta:id, acierto:ok, modo, avance:avance()});
+}
+
+/* ===================== REGISTRO DE USO ===================== */
+function evento(tipo, datos={}){
+  if(!usuario) return;
+  const ev = Object.assign({t:new Date().toISOString(), tipo, sesion:SESION}, datos);
+  if(MODO_DEMO){
+    const b = leer(K_BITACORA) || [];
+    b.push(Object.assign({correo:usuario.correo, grupo:usuario.grupo}, ev));
+    escribir(K_BITACORA, b); return;
+  }
+  const cola = leer(kCola(usuario.correo)) || []; cola.push(ev); escribir(kCola(usuario.correo), cola);
+  clearTimeout(evento._t); evento._t = setTimeout(enviarCola, 1500);
+}
+async function enviarCola(){
+  if(MODO_DEMO || !usuario) return;
+  const cola = leer(kCola(usuario.correo)) || []; if(!cola.length) return;
+  try{
+    const r = await fetch(CONFIG.ENDPOINT, {method:"POST", body:JSON.stringify({accion:"eventos", correo:usuario.correo, eventos:cola, estado, avance:avance()})});
+    const j = await r.json();
+    if(j.ok) escribir(kCola(usuario.correo), (leer(kCola(usuario.correo)) || []).slice(cola.length));
+  }catch(e){ /* se reintenta con el siguiente evento */ }
+}
+addEventListener("pagehide", () => {
+  if(MODO_DEMO || !usuario || !navigator.sendBeacon) return;
+  const cola = leer(kCola(usuario.correo)) || []; if(!cola.length) return;
+  if(navigator.sendBeacon(CONFIG.ENDPOINT, JSON.stringify({accion:"eventos", correo:usuario.correo, eventos:cola, estado, avance:avance()}))) escribir(kCola(usuario.correo), []);
+});
+
+async function entrar(correo){
+  correo = (correo||"").trim().toLowerCase();
+  const err = document.getElementById("err-ingreso");
+  if(!/^[a-z0-9._-]+@ufps\.edu\.co$/.test(correo)){ err.textContent = "Escriba su correo institucional, terminado en @ufps.edu.co."; return; }
+  let grupo = "Demo", remoto = null;
+  if(!MODO_DEMO){
+    err.textContent = "Verificando…";
+    try{
+      const r = await fetch(CONFIG.ENDPOINT, {method:"POST", body:JSON.stringify({accion:"entrar", correo})});
+      const j = await r.json();
+      if(!j.ok){ err.textContent = "Ese correo no aparece en las listas del curso. Revise cómo lo escribió."; return; }
+      grupo = j.grupo; remoto = j.estado;
+    }catch(e){ err.textContent = "No hay conexión con el servidor. Intente de nuevo en un momento."; return; }
+  }
+  usuario = {correo, grupo};
+  escribir(K_USUARIO, usuario);
+  const local = leer(kEstado(correo)) || {q:{}};
+  estado = (remoto && intentosTotales(remoto) > intentosTotales(local)) ? remoto : local;
+  guardarEstado();
+  evento("ingreso");
+  ir("ruta");
+}
+function salir(){ enviarCola(); usuario = null; estado = {q:{}}; try{ localStorage.removeItem(K_USUARIO); }catch(e){} ir("ruta"); }
+
+/* ===================== NAVEGACIÓN ===================== */
+let vista = "ruta", sesion = null, temporizador = null;
+let tarjeta = {filtro:"todas", i:0, reverso:false};
+let herramienta = "tasador";
+let tasador = {tipo:"muerte", grav:0, nivel:0, ddhh:false};
+let panel = {grupo:"todos", orden:"avance", abierto:null, datos:null, error:""};
+
+const app = document.getElementById("app");
+const mezclar = a => { const b = a.slice(); for(let i=b.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [b[i],b[j]]=[b[j],b[i]]; } return b; };
+const letra = i => "ABCDEFG"[i];
+const dos = n => String(n).padStart(2,"0");
+const P = id => PREGUNTAS.find(p => p.id === id);
+const resumen = p => p.corto ? `<b>${p.corto}.</b> ${p.enunciado}` : p.enunciado;
+const esDelConsejo = p => /Consejo de Estado/.test((p.cita || "") + " " + (p.fundamento || ""));
+const ficha = (p, compacta) => p.contexto ? `<div class="contexto${compacta ? " compacta" : ""}"><p class="ceja">${p.etiqueta || "La sentencia"}${p.corto ? " · " + p.corto : ""}</p><p class="ctx-txt">${p.contexto}</p>${p.cita ? `<p class="ctx-cita">${p.cita}</p>` : ""}</div>` : "";
+const E = id => ESTACIONES.find(e => e.id === id);
+
+function ir(v){
+  detenerReloj(); vista = v;
+  if(v !== "sesion" && v !== "resultado") sesion = null;
+  if(v !== "docente" && location.hash === "#docente") history.replaceState(null, "", location.pathname + location.search);
+  render(); window.scrollTo({top:0});
+}
+function pintarCabecera(){
+  const q = document.getElementById("quien"), m = document.getElementById("menu");
+  if(vista === "docente"){
+    q.innerHTML = `<b>Panel del docente</b><button data-ir="ruta">Volver a la herramienta</button>`;
+    m.innerHTML = ""; m.style.display = "none"; return;
+  }
+  if(!usuario){ q.innerHTML = ""; m.innerHTML = ""; m.style.display = "none"; return; }
+  m.style.display = "";
+  q.innerHTML = `<b>${usuario.correo}</b>${usuario.grupo !== "Demo" ? `Grupo ${usuario.grupo} · ` : ""}<button data-accion="salir">Salir</button>`;
+  const n = enRepaso().length;
+  const activa = (vista==="sesion"||vista==="resultado") ? (sesion && sesion.modo==="simulacro" ? "simulacro" : sesion && sesion.modo==="errores" ? "errores" : "ruta") : vista;
+  m.innerHTML = [["ruta","La ruta"],["tarjetas","Tarjetas"],["simulacro","Simulacro"],["errores","Mis errores",n],["herramientas","Herramientas"]]
+    .map(([k,t,c]) => `<button data-ir="${k}" aria-current="${activa===k}">${t}${c ? `<span class="num">${c}</span>` : ""}</button>`).join("");
+}
+function render(){
+  pintarCabecera();
+  document.getElementById("pie-demo").innerHTML = MODO_DEMO ? `<p><b style="font-size:15px">Modo demo</b>Los datos se guardan solo en este navegador; todavía no llegan a la hoja del docente.</p><button data-accion="restablecer">Restablecer el demo</button>` : "";
+  if(vista === "docente") return vDocente();
+  if(!usuario){ app.innerHTML = vIngreso(); return; }
+  app.innerHTML = {ruta:vRuta, sesion:vPregunta, resultado:vResultado, tarjetas:vTarjetas, simulacro:vSimulacro, errores:vErrores, herramientas:vHerramientas}[vista]();
+}
+
+/* ===================== TABLERO 10 x 10 ===================== */
+function tablero(s, ilustrativo){
+  let html = "";
+  ESTACIONES.forEach((e, fila) => {
+    html += `<span class="fila-et">${dos(e.id)}</span>`;
+    const ps = pregDe(e.id);
+    for(let k=0;k<10;k++){
+      let c = "pend";
+      if(ilustrativo){ c = k < Math.max(0, 9 - fila*1.3) ? "dom" : (k === Math.floor(9 - fila*1.3) ? "rep" : ""); }
+      else if(ps[k]){ const r = s.q[ps[k].id]; c = !r ? "" : r.repaso ? "rep" : r.ultima ? "dom" : "vista"; }
+      html += `<i class="casilla ${c}"></i>`;
+    }
+  });
+  return `<div class="tablero" aria-hidden="true">${html}</div>`;
+}
+const leyenda = `<div class="leyenda"><span><i class="casilla dom"></i>Dominada</span><span><i class="casilla rep"></i>En repaso</span><span><i class="casilla"></i>Sin responder</span>${PREGUNTAS.length < CONFIG.TOTAL ? `<span><i class="casilla pend"></i>Llega en la versión completa</span>` : ""}</div>`;
+
+/* ===================== VISTA: INGRESO ===================== */
+function vIngreso(){
+  return `<section class="banda"><div class="contenedor ingreso">
+    <div>
+      ${PREGUNTAS.length < CONFIG.TOTAL ? `<span class="demo">Demo · ${PREGUNTAS.length} de 100 preguntas</span>` : ""}
+      <p class="ceja">Derecho Contencioso Administrativo · Examen final 2026‑2</p>
+      <h1 class="titular"><em>100</em> preguntas preparatorias para examen final</h1>
+      <p class="firma"><b>Prof. Carlos Arturo Ramos Mejía</b>Magíster en Derecho Constitucional · Especialista en Negociación</p>
+      <p class="entrada">Diez estaciones que recorren el proceso contencioso administrativo, de la jurisdicción a la tasación del daño. Cada respuesta explica el porqué, el fundamento y la trampa en la que suele caerse.</p>
+      <form class="form-ingreso" id="form-ingreso" autocomplete="on">
+        <label for="correo">Correo institucional</label>
+        <div class="campo-linea"><input id="correo" name="email" type="email" inputmode="email" placeholder="nombre@ufps.edu.co" required></div>
+        <button class="btn" type="submit">Entrar <span class="flecha">→</span></button>
+        <p class="error" id="err-ingreso" role="alert"></p>
+        <p class="nota-privada">Su avance queda asociado a su correo, para que pueda continuar desde cualquier dispositivo y para el seguimiento del curso.</p>
+      </form>
+    </div>
+    <div>${tablero(null, true)}<p class="pie-ilustr">Cada casilla es una pregunta; cada fila, una estación. La meta es pintar de rojo las cien.</p></div>
+  </div></section>`;
+}
+
+/* ===================== VISTA: RUTA ===================== */
+function vRuta(){
+  const dom = PREGUNTAS.filter(p => dominada(p.id)).length;
+  const estDom = ESTACIONES.filter(e => avanceEst(e.id).ok).length;
+  const respuestas = intentosTotales(estado);
+  const experto = estDom === ESTACIONES.length;
+  return `
+  <section class="banda"><div class="contenedor">
+    ${PREGUNTAS.length < CONFIG.TOTAL ? `<span class="demo">Demo · ${PREGUNTAS.length} de 100 preguntas</span>` : ""}
+    <p class="ceja">Derecho Contencioso Administrativo · Examen final 2026‑2</p>
+    <h1 class="titular"><em>100</em> preguntas preparatorias para examen final</h1>
+    <p class="firma"><b>Prof. Carlos Arturo Ramos Mejía</b>Magíster en Derecho Constitucional · Especialista en Negociación</p>
+    <p class="entrada">Diez estaciones que siguen el orden del proceso. No basta con acertar: cada respuesta trae el porqué, el fundamento, la trampa y una pista para ir más allá del examen.</p>
+    <button class="btn" data-accion="continuar">${respuestas ? "Seguir estudiando" : "Empezar"} <span class="flecha">→</span></button>
+  </div></section>
+  <section class="banda hueso"><div class="contenedor mi-avance">
+    <div>${tablero(estado)}${leyenda}</div>
+    <div>
+      <p class="ceja">Su avance</p>
+      <div class="cifra-grande">${avance()}<small>%</small></div>
+      <p class="cifra-pie">de las 100 preguntas dominadas</p>
+      <ul class="datos">
+        <li><span>Preguntas dominadas</span><b>${dom}</b></li>
+        <li><span>Estaciones en rojo</span><b>${estDom} de 10</b></li>
+        <li><span>En repaso</span><b>${enRepaso().length}</b></li>
+        <li><span>Respuestas dadas</span><b>${respuestas}</b></li>
+      </ul>
+    </div>
+  </div></section>
+  <section class="banda"><div class="contenedor">
+    <h2 class="seccion">La ruta del proceso</h2>
+    <p class="seccion-bajada">Una estación se pinta de rojo cuando domina el 80 % de sus preguntas. Una pregunta fallada vuelve hasta que la acierte dos veces seguidas.</p>
+    <ol class="indice">${ESTACIONES.map(e => {
+      const a = avanceEst(e.id); const cerrada = a.total === 0;
+      const est = cerrada ? "<b>Próximamente</b>En la versión completa" : a.ok ? "<b>Dominada</b>" : `<b>${a.dom} de ${a.total}</b>preguntas dominadas`;
+      const inner = `<span class="est-num">${dos(e.id)}</span>
+        <span><span class="est-tit" style="display:block">${e.titulo}</span><span class="est-temas">${e.temas}</span></span>
+        <span class="est-estado">${est}${cerrada ? "" : `<span class="regla-avance" style="display:block"><i style="width:${Math.round(a.dom/a.total*100)}%"></i></span>`}</span>
+        <span class="flecha">${cerrada ? "" : "→"}</span>`;
+      return `<li>${cerrada ? `<div class="est cerrada">${inner}</div>` : `<button class="est ${a.ok?"dominada":""}" data-estacion="${e.id}">${inner}</button>`}</li>`;
+    }).join("")}</ol>
+    <div class="sello ${experto?"ganado":""}">
+      <svg class="sello-svg" viewBox="0 0 120 120" aria-hidden="true">
+        <defs><path id="sello-arco" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/></defs>
+        <circle cx="60" cy="60" r="58" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="60" cy="60" r="34" fill="none" stroke="currentColor" stroke-width="1"/>
+        <text font-size="9" letter-spacing="1.2" transform="rotate(-20 60 60)"><textPath href="#sello-arco" textLength="276" lengthAdjust="spacing">EXPERTO EN LO CONTENCIOSO · UFPS · 2026 ·</textPath></text>
+        <text class="sello-num" x="60" y="65" text-anchor="middle" font-size="25">100</text>
+        <text x="60" y="78" text-anchor="middle" font-size="6.5" letter-spacing="1.4">PREGUNTAS</text>
+      </svg>
+      <div><b>${experto ? "Insignia obtenida" : "La insignia del experto"}</b><p>${experto ? "Domina las diez estaciones." : `Se obtiene al pintar de rojo las diez estaciones. Lleva ${estDom} de 10.`}</p></div>
+    </div>
+  </div></section>
+  <section class="banda hueso borde"><div class="contenedor jurisprudencia">
+    <div>
+      <p class="ceja">Para ir más allá</p>
+      <h2 class="seccion">Lea las sentencias completas</h2>
+      <p class="seccion-bajada" style="margin:0">El buscador de la relatoría del Consejo de Estado permite consultar las providencias que se citan en las preguntas y seguir la jurisprudencia de la corporación. Úselo con el radicado o el número interno que aparece en cada fundamento.</p>
+    </div>
+    <a class="tarjeta-ext" href="https://consejodeestado.gov.co/buscador-de-jurisprudencia2/index.htm" target="_blank" rel="noopener">
+      <span class="ceja gris" style="margin:0">Consejo de Estado · Relatoría</span>
+      <b>Buscador de jurisprudencia</b>
+      <span class="ext-url">consejodeestado.gov.co <span class="flecha">→</span></span>
+    </a>
+  </div></section>`;
+}
+
+/* ===================== SESIONES DE PREGUNTAS ===================== */
+function iniciar(ids, modo, titulo){
+  sesion = {ids, modo, titulo, i:0, resp:{}, orden:{}, mezcla:{}, inicio:Date.now()};
+  vista = "sesion"; render(); window.scrollTo({top:0});
+  if(modo === "simulacro"){ evento("simulacro-inicio", {modo}); temporizador = setInterval(() => { const el = document.getElementById("reloj"); if(el) el.textContent = tiempo(); }, 1000); }
+}
+function detenerReloj(){ if(temporizador){ clearInterval(temporizador); temporizador = null; } }
+function tiempo(){ const s = Math.floor((Date.now()-sesion.inicio)/1000); return `${dos(Math.floor(s/60))}:${dos(s%60)}`; }
+
+function vPregunta(){
+  const id = sesion.ids[sesion.i], p = P(id), e = E(p.est), r = sesion.resp[id];
+  const sim = sesion.modo === "simulacro";
+  const seg = sesion.ids.map((q,k) => { const x = sesion.resp[q]; let c = k === sesion.i && !x ? "actual" : ""; if(x) c = sim ? "hecha" : (x.ok ? "ok" : "mal"); return `<i class="${c}"></i>`; }).join("");
+  let cuerpo;
+  if(p.tipo === "opcion"){
+    const vf = p.opciones.length === 2;
+    cuerpo = `<div class="opciones">${p.opciones.map((o,k) => {
+      let c = "";
+      if(r){ if(sim) c = k===r.elegida ? "elegida" : ""; else if(k===p.correcta) c = "correcta"; else if(k===r.elegida) c = "incorrecta"; else c = "apagada"; }
+      return `<button class="opcion ${c}" data-op="${k}" ${r && !sim ? "disabled" : ""}><span class="letra">${vf ? (k===0?"V":"F") : letra(k)}</span><span>${o}</span></button>`;
+    }).join("")}</div>`;
+  } else {
+    if(!sesion.mezcla[id]){ let m; do { m = mezclar(p.items.map((_,k)=>k)); } while(m.every((v,k)=>v===k)); sesion.mezcla[id] = m; }
+    const eleg = sesion.orden[id] || [];
+    const rest = sesion.mezcla[id].filter(k => !eleg.includes(k));
+    cuerpo = `<p class="ayuda">Toque las etapas en el orden en que ocurren.</p>
+      <ol class="secuencia">${eleg.map((k,pos) => `<li class="${r && !sim ? (k===pos?"ok":"mal") : ""}"><b>${pos+1}</b><span>${p.items[k]}</span></li>`).join("")}${!r && rest.length ? `<li class="hueco">${eleg.length ? "Siguiente etapa…" : "Primera etapa…"}</li>` : ""}</ol>
+      ${r ? "" : `<div class="fichas">${rest.map(k => `<button class="ficha" data-item="${k}">${p.items[k]}</button>`).join("")}</div>
+      <div class="botonera"><button class="btn chico" data-accion="comprobar" ${rest.length?"disabled":""}>Comprobar <span class="flecha">→</span></button>
+      <button class="enlace" data-accion="deshacer" ${eleg.length?"":"disabled"}>Deshacer</button></div>`}`;
+  }
+  const ultima = sesion.i === sesion.ids.length-1;
+  return `<section class="banda"><div class="contenedor angosto">
+    <div class="sesion-cab">
+      <button class="volver" data-ir="${sim ? "simulacro" : sesion.modo==="errores" ? "errores" : "ruta"}">← Salir</button>
+      <span class="contador">${sesion.titulo} · pregunta ${sesion.i+1} de ${sesion.ids.length}</span>
+      ${sim ? `<span class="reloj" id="reloj">${tiempo()}</span>` : ""}
+    </div>
+    <div class="segmentos">${seg}</div>
+    <p class="ceja">Estación ${dos(e.id)} · ${e.titulo} · ${p.nivel}${p.tipo==="ordenar" ? " · Ordenar" : ""}${p.ampliacion ? " · Ampliación" : ""}</p>
+    ${ficha(p)}
+    <h2 class="enunciado">${p.enunciado}</h2>
+    ${cuerpo}
+    ${r && !sim ? retro(p, r.ok) : ""}
+    ${r ? `<div class="siguiente"><button class="btn" data-accion="siguiente">${ultima ? (sim ? "Terminar y ver resultados" : "Ver el resultado") : "Siguiente pregunta"} <span class="flecha">→</span></button></div>` : ""}
+  </div></section>`;
+}
+function retro(p, ok){
+  const correcta = p.tipo === "opcion"
+    ? `<p class="resp-correcta">La respuesta es ${p.opciones.length===2 ? `<b>${p.opciones[p.correcta].toLowerCase()}</b>.` : `la <b>${letra(p.correcta)}</b>: ${p.opciones[p.correcta]}`}</p>`
+    : `<p class="resp-correcta">El orden correcto es:</p><ol class="orden-ok">${p.items.map(x => `<li>${x}</li>`).join("")}</ol>`;
+  return `<section class="veredicto" aria-live="polite">
+    <h3 class="${ok?"ok":"mal"}">${ok ? "Correcto." : "No es correcto."}</h3>
+    ${ok ? "" : correcta}
+    <div class="nota">
+      <div><h4>Por qué</h4><p>${p.porque}</p><h4>Fundamento</h4><p>${p.fundamento}</p></div>
+      <div><div class="recuadro"><h4>La trampa</h4><p>${p.trampa}</p></div><h4>Para ir más allá</h4><p>${p.masAlla}</p>${esDelConsejo(p) ? `<p><a class="enlace-ext" href="https://consejodeestado.gov.co/buscador-de-jurisprudencia2/index.htm" target="_blank" rel="noopener">Buscar la sentencia en la relatoría del Consejo de Estado <span class="flecha">→</span></a></p>` : ""}</div>
+    </div></section>`;
+}
+function responder(k){
+  const id = sesion.ids[sesion.i], p = P(id), sim = sesion.modo === "simulacro";
+  if(sesion.resp[id] && !sim) return;
+  sesion.resp[id] = {elegida:k, ok:k === p.correcta};
+  if(!sim) registrar(id, sesion.resp[id].ok, sesion.modo);
+  render();
+}
+function comprobarOrden(){
+  const id = sesion.ids[sesion.i], p = P(id), sec = sesion.orden[id] || [];
+  sesion.resp[id] = {elegida:sec.slice(), ok: sec.length===p.items.length && sec.every((v,k)=>v===k)};
+  if(sesion.modo !== "simulacro") registrar(id, sesion.resp[id].ok, sesion.modo);
+  render();
+}
+function siguiente(){
+  if(sesion.i < sesion.ids.length-1){ sesion.i++; render(); window.scrollTo({top:0}); return; }
+  if(sesion.modo === "simulacro"){
+    sesion.duracion = tiempo(); detenerReloj();
+    sesion.ids.forEach(id => registrar(id, sesion.resp[id].ok, "simulacro"));
+    const b = sesion.ids.filter(id => sesion.resp[id].ok).length;
+    evento("simulacro-fin", {aciertos:b, total:sesion.ids.length, duracion:sesion.duracion, avance:avance()});
+  }
+  vista = "resultado"; render(); window.scrollTo({top:0});
+}
+
+/* ===================== VISTA: RESULTADO ===================== */
+function vResultado(){
+  const total = sesion.ids.length, buenos = sesion.ids.filter(id => sesion.resp[id].ok).length;
+  const porEst = {};
+  sesion.ids.forEach(id => { const p = P(id); porEst[p.est] = porEst[p.est] || {t:0,b:0}; porEst[p.est].t++; if(sesion.resp[id].ok) porEst[p.est].b++; });
+  const malas = total - buenos;
+  return `<section class="banda"><div class="contenedor angosto">
+    <p class="ceja">${sesion.modo==="simulacro" ? "Resultado del simulacro" : "Resultado · " + sesion.titulo}</p>
+    <div class="cifra-grande" style="color:var(--tinta)">${buenos}<span style="color:var(--gris-claro)"> / ${total}</span></div>
+    <p class="entrada" style="margin-top:14px">${buenos===total ? "Sin errores." : `${malas === 1 ? "La pregunta que falló queda" : `Las ${malas} preguntas que falló quedan`} en «Mis errores» hasta que las acierte dos veces seguidas.`}${sesion.duracion ? ` Tiempo: ${sesion.duracion}.` : ""}</p>
+    ${Object.keys(porEst).length > 1 ? `<div class="cifras">${Object.entries(porEst).map(([e,v]) => `<div><b>${v.b}<small> / ${v.t}</small></b><span>${dos(+e)} · ${E(+e).titulo}</span></div>`).join("")}</div>` : ""}
+    <h2 class="seccion" style="font-size:28px">Pregunta por pregunta</h2>
+    <ul class="lista">${sesion.ids.map(id => { const p = P(id), ok = sesion.resp[id].ok;
+      return `<li><details><summary><span class="marca ${ok?"ok":"mal"}">${ok?"✓":"✗"}</span><span>${resumen(p)}</span></summary>
+        <div class="det"><p><b>Respuesta:</b> ${p.tipo==="opcion" ? p.opciones[p.correcta] : p.items.join(" → ")}</p><p><b>Por qué:</b> ${p.porque}</p><p><b>Fundamento:</b> ${p.fundamento}</p><p><b>La trampa:</b> ${p.trampa}</p></div></details></li>`; }).join("")}</ul>
+    <div class="botonera">${enRepaso().length ? `<button class="btn" data-ir="errores">Repasar mis errores <span class="flecha">→</span></button>` : ""}<button class="enlace" data-ir="ruta">Volver a la ruta <span class="flecha">→</span></button></div>
+  </div></section>`;
+}
+
+/* ===================== SIMULACRO, ERRORES, TARJETAS ===================== */
+function vSimulacro(){
+  return `<section class="banda"><div class="contenedor angosto">
+    <p class="ceja">Simulacro de examen</p>
+    <h1 class="titular medio">Póngase a prueba como si fuera el examen</h1>
+    <p class="entrada">Preguntas al azar de todas las estaciones, con reloj y sin ver las respuestas hasta el final. Al terminar verá el resultado por estación y la explicación de cada pregunta.</p>
+    <ul class="datos" style="margin:0 0 30px"><li><span>Preguntas</span><b>${Math.min(25, PREGUNTAS.length)} al azar de ${PREGUNTAS.length === CONFIG.TOTAL ? "las 100" : `las ${PREGUNTAS.length} disponibles`}</b></li><li><span>Retroalimentación</span><b>al final</b></li></ul>
+    <button class="btn" data-accion="simular">Empezar el simulacro <span class="flecha">→</span></button>
+  </div></section>`;
+}
+function vErrores(){
+  const lista = enRepaso();
+  return `<section class="banda"><div class="contenedor angosto">
+    <p class="ceja">Mis errores</p>
+    <h1 class="titular medio">Lo que falló vuelve hasta que lo domine</h1>
+    ${!lista.length ? `<p class="vacio">No tiene preguntas en repaso. Cada pregunta que falle aparecerá aquí hasta que la acierte dos veces seguidas.</p>` : `
+    <p class="entrada">${lista.length === 1 ? "Una pregunta espera" : `${lista.length} preguntas esperan`} su segunda oportunidad.</p>
+    <ul class="lista">${lista.map(p => `<li><details><summary><span class="marca mal">✗</span><span>${resumen(p)}</span></summary><div class="det"><p>Estación ${dos(p.est)} · aciertos seguidos: ${estado.q[p.id].racha} de 2</p></div></details></li>`).join("")}</ul>
+    <button class="btn" data-accion="repasar">Repasar ahora <span class="flecha">→</span></button>`}
+  </div></section>`;
+}
+function vTarjetas(){
+  const lista = tarjeta.filtro === "todas" ? PREGUNTAS : PREGUNTAS.filter(p => p.est == tarjeta.filtro);
+  if(tarjeta.i >= lista.length) tarjeta.i = 0;
+  const p = lista[tarjeta.i];
+  const resp = p.tipo === "opcion" ? p.opciones[p.correcta] : p.items.map((x,k) => `${k+1}. ${x}`).join("<br>");
+  return `<section class="banda"><div class="contenedor angosto">
+    <p class="ceja">Tarjetas</p>
+    <h1 class="titular medio">La pregunta al frente, la respuesta al voltear</h1>
+    <div class="filtros"><label for="filtro">Estación</label><select id="filtro"><option value="todas">Todas</option>${ESTACIONES.filter(e => pregDe(e.id).length).map(e => `<option value="${e.id}" ${tarjeta.filtro==e.id?"selected":""}>${dos(e.id)} · ${e.titulo}</option>`).join("")}</select></div>
+    <div class="flash ${tarjeta.reverso?"reverso":""}">
+      ${tarjeta.reverso
+        ? `<p class="ceja">Respuesta</p><p class="f-resp">${resp}</p><p>${p.porque}</p><p style="color:var(--gris);font-size:14.5px"><b>Fundamento:</b> ${p.fundamento}</p>`
+        : `<p class="ceja">Estación ${dos(p.est)} · ${p.nivel}${p.ampliacion ? " · Ampliación" : ""}</p>${ficha(p, true)}<p class="f-txt">${p.enunciado}</p>`}
+    </div>
+    <div class="flash-nav">
+      <button class="enlace" data-accion="t-ant" ${tarjeta.i===0?"disabled":""}>← Anterior</button>
+      <span class="contador">${tarjeta.i+1} de ${lista.length}</span>
+      <button class="enlace" data-accion="t-sig" ${tarjeta.i===lista.length-1?"disabled":""}>Siguiente →</button>
+    </div>
+    <button class="btn" data-accion="voltear">${tarjeta.reverso ? "Ver la pregunta" : "Voltear la tarjeta"}</button>
+  </div></section>`;
+}
+
+/* ===================== HERRAMIENTAS ===================== */
+function vHerramientas(){
+  return `<section class="banda"><div class="contenedor">
+    <p class="ceja">Herramientas</p>
+    <h1 class="titular medio">Cómo se tasa el daño y cómo corre el proceso</h1>
+    <div class="subnav"><button data-herr="tasador" aria-pressed="${herramienta==="tasador"}">Tasador de daño moral</button><button data-herr="reloj" aria-pressed="${herramienta==="reloj"}">Reloj del proceso</button></div>
+    ${herramienta === "tasador" ? vTasador() : vReloj()}
+  </div></section>`;
+}
+function vTasador(){
+  const t = tasador, fila = t.tipo === "muerte" ? 0 : t.grav, base = LESIONES[fila].v[t.nivel];
+  const fmt = n => String(n).replace(".", ","), monto = t.ddhh ? base*3 : base;
+  const filas = t.tipo === "muerte" ? [LESIONES[0]] : LESIONES;
+  return `
+    <div class="campos">
+      <div class="campo"><label for="t-tipo">Qué causó el daño</label><select id="t-tipo"><option value="muerte" ${t.tipo==="muerte"?"selected":""}>Muerte de la víctima</option><option value="lesiones" ${t.tipo==="lesiones"?"selected":""}>Lesiones a la víctima</option></select></div>
+      ${t.tipo === "lesiones" ? `<div class="campo"><label for="t-grav">Gravedad de la lesión</label><select id="t-grav">${LESIONES.map((l,k) => `<option value="${k}" ${t.grav==k?"selected":""}>${l.g}</option>`).join("")}</select></div>` : ""}
+      <div class="campo"><label for="t-nivel">Quién reclama</label><select id="t-nivel">${(t.tipo==="muerte"?NIVELES_MUERTE:NIVELES).map((n,k) => `<option value="${k}" ${t.nivel==k?"selected":""}>${n}</option>`).join("")}</select></div>
+    </div>
+    <label class="check"><input type="checkbox" id="t-ddhh" ${t.ddhh?"checked":""}><span>Grave violación de derechos humanos o del DIH (regla de excepción del exp. 32988)</span></label>
+    <div class="salida">
+      <div class="monto">${t.ddhh ? "≤ " : ""}${fmt(monto)}<small>SMLMV</small></div>
+      <p>${t.ddhh ? `El referente es ${fmt(base)} SMLMV. En graves violaciones puede reconocerse hasta el triple, si se prueba una mayor intensidad y gravedad del daño y el juez lo motiva.` : `Referente de las unificaciones de 2014 para ${t.tipo==="muerte" ? "la muerte" : "lesiones de esa gravedad"}. No es una tarifa: el juez lo determina y lo motiva según lo probado.`}</p>
+    </div>
+    <div class="tabla-wrap"><table>
+      <thead><tr><th>${t.tipo==="muerte" ? "Muerte" : "Gravedad de la lesión"}</th>${[1,2,3,4,5].map(n => `<th>Nivel ${n}</th>`).join("")}</tr></thead>
+      <tbody>${filas.map((l,k) => { const act = t.tipo==="muerte" || k===t.grav;
+        return `<tr class="${act?"fila-activa":""}"><td>${t.tipo==="muerte" ? "Muerte" : l.g}</td>${l.v.map((v,n) => `<td class="${act && n==t.nivel ? "activa" : ""}">${fmt(v)}</td>`).join("")}</tr>`; }).join("")}</tbody>
+    </table></div>
+    <p class="fuente">${t.tipo==="muerte" ? "Consejo de Estado, Sección Tercera, Sala Plena, unificaciones de 28 de agosto de 2014 (exps. 26251 y 27709)." : "Unificación de 28 de agosto de 2014 (exp. 31172), tal como la transcribe la Corte Constitucional en la T-671 de 2017, párr. 46. El porcentaje de incapacidad no es tarifa legal."}</p>
+    <div class="avisos">
+      <div class="aviso"><b>Daño a la salud</b>Solo lo reclama la víctima directa. Tope excepcional de 400 SMLMV. No se acumula con la afectación de bienes constitucionalmente protegidos, que es excepcional y llega hasta 100 SMLMV.</div>
+      <div class="aviso"><b>Privación injusta de la libertad</b>No use la tabla de 2014 (exp. 36149): fue sustituida por la unificación de 29 de noviembre de 2021 (exp. 46681).</div>
+    </div>`;
+}
+function vReloj(){
+  return `<p class="seccion-bajada">Toque cada etapa para ver qué pasa, cuánto dura y dónde está en la ley.</p>
+  <ol class="cronologia">${RELOJ.map((h,k) => `<li class="hito" id="hito-${k}">
+    <button data-hito="${k}" aria-expanded="false"><span class="h-num">${dos(k+1)}</span><span class="h-tit">${h.t}</span><span class="h-term">${h.term}</span><span class="h-mas">+</span></button>
+    <div class="h-det"><p>${h.d}</p><p style="color:var(--rojo-osc);font-weight:600">${h.f}</p></div></li>`).join("")}</ol>`;
+}
+
+/* ===================== PANEL DEL DOCENTE (#docente) ===================== */
+async function cargarPanel(clave){
+  if(MODO_DEMO){
+    const ev = leer(K_BITACORA) || [];
+    const correos = [...new Set(ev.map(e => e.correo))];
+    const progreso = correos.map(c => ({correo:c, estado: leer(kEstado(c)) || {q:{}}}));
+    panel.datos = {estudiantes: correos.map(c => ({correo:c, grupo:(ev.find(e => e.correo===c)||{}).grupo || "Demo", nombre:""})), eventos:ev, progreso};
+    return;
+  }
+  const r = await fetch(CONFIG.ENDPOINT, {method:"POST", body:JSON.stringify({accion:"panel", clave})});
+  const j = await r.json();
+  if(!j.ok) throw new Error("clave");
+  try{ sessionStorage.setItem("cca100-clave", clave); }catch(e){}
+  panel.datos = j;
+}
+function agregar(d){
+  const porCorreo = {};
+  d.estudiantes.forEach(s => porCorreo[s.correo] = {correo:s.correo, grupo:s.grupo, nombre:s.nombre || "", eventos:[], estado:{q:{}}});
+  d.eventos.forEach(e => { const s = porCorreo[e.correo]; if(s) s.eventos.push(e); });
+  (d.progreso || []).forEach(p => { const s = porCorreo[p.correo]; if(s && p.estado) s.estado = typeof p.estado === "string" ? JSON.parse(p.estado) : p.estado; });
+  const ahora = Date.now();
+  return Object.values(porCorreo).map(s => {
+    const ev = s.eventos.slice().sort((a,b) => new Date(a.t) - new Date(b.t));
+    const sesiones = {};
+    ev.forEach(e => { const x = sesiones[e.sesion] = sesiones[e.sesion] || {inicio:e.t, fin:e.t, resp:0, ok:0, avance:null}; x.fin = e.t; if(e.tipo==="respuesta"){ x.resp++; if(e.acierto===true || e.acierto==="TRUE" || e.acierto==="true") x.ok++; } if(e.avance !== undefined && e.avance !== "") x.avance = +e.avance; });
+    const lista = Object.values(sesiones).sort((a,b) => new Date(a.inicio) - new Date(b.inicio));
+    let ultimo = 0; lista.forEach(x => { if(x.avance === null) x.avance = ultimo; ultimo = x.avance; });
+    const respuestas = ev.filter(e => e.tipo === "respuesta");
+    const ok = respuestas.filter(e => e.acierto===true || e.acierto==="TRUE" || e.acierto==="true").length;
+    const minutos = lista.reduce((a,x) => a + Math.min(90, (new Date(x.fin) - new Date(x.inicio))/60000), 0);
+    const dias = new Set(ev.map(e => String(e.t).slice(0,10))).size;
+    const ultima = ev.length ? new Date(ev[ev.length-1].t).getTime() : 0;
+    const av = avanceDe(s.estado);
+    return Object.assign(s, {sesiones:lista, ingresos:lista.length, respuestas:respuestas.length, aciertos: respuestas.length ? Math.round(ok/respuestas.length*100) : null, minutos:Math.round(minutos), dias, ultima, avance: av, activo7: ultima && (ahora-ultima) < 7*864e5});
+  });
+}
+function hace(ms){
+  if(!ms) return "—";
+  const m = Math.round((Date.now()-ms)/60000);
+  if(m < 1) return "hace un momento"; if(m < 60) return `hace ${m} min`;
+  const h = Math.round(m/60); if(h < 24) return `hace ${h} h`;
+  const d = Math.round(h/24); if(d === 1) return "ayer"; if(d < 30) return `hace ${d} días`;
+  return new Date(ms).toLocaleDateString("es-CO", {day:"numeric", month:"short"});
+}
+function tira(s){
+  return `<span class="tira">${ESTACIONES.map(e => { const a = avanceEst(e.id, s.estado); const f = a.total ? a.dom/a.total : 0;
+    return `<i title="Estación ${e.id}: ${a.dom} de ${a.total}" style="${a.total ? (f ? `background:rgba(226,2,26,${0.25+0.75*f});border-color:var(--rojo)` : "") : "border-style:dashed;border-color:#E3E3E3"}"></i>`; }).join("")}</span>`;
+}
+function grafico(s){
+  const pts = s.sesiones; if(!pts.length) return `<p class="fuente">Aún no hay sesiones.</p>`;
+  const W = 560, H = 190, mx = 46, my = 22;
+  const tope = Math.max(10, Math.ceil(Math.max(...pts.map(p => p.avance))/10)*10);
+  const x = i => pts.length === 1 ? W/2 : mx + i*(W-mx-20)/(pts.length-1);
+  const y = v => H - my - v/tope*(H - my*2);
+  let paso = ""; pts.forEach((p,i) => { paso += i===0 ? `M${x(i)},${y(p.avance)}` : ` H${x(i)} V${y(p.avance)}`; });
+  const marcas = [0, tope/2, tope].map(v => `<line x1="${mx}" x2="${W-10}" y1="${y(v)}" y2="${y(v)}" stroke="${v?"#E4E4E4":"#111"}" stroke-width="${v?1:1.2}"/><text x="${mx-10}" y="${y(v)+4}" text-anchor="end" font-family="Source Serif 4, Georgia, serif" font-size="12" fill="#6A6A6A">${v} %</text>`).join("");
+  const fechas = pts.map((p,i) => (pts.length <= 8 || i % Math.ceil(pts.length/8) === 0) ? `<text x="${x(i)}" y="${H-4}" text-anchor="middle" font-family="Libre Franklin, Arial, sans-serif" font-size="10.5" fill="#6A6A6A" letter-spacing=".04em">${new Date(p.inicio).toLocaleDateString("es-CO",{day:"numeric",month:"short"}).toUpperCase()}</text>` : "").join("");
+  const puntos = pts.map((p,i) => `<rect x="${x(i)-4}" y="${y(p.avance)-4}" width="8" height="8" fill="#fff" stroke="#E2021A" stroke-width="2"><title>${new Date(p.inicio).toLocaleString("es-CO")} · ${p.resp} respuestas · avance ${p.avance} %</title></rect>`).join("");
+  const ult = pts[pts.length-1];
+  return `<div class="grafico"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Avance por sesión">${marcas}<path d="${paso}" fill="none" stroke="#E2021A" stroke-width="2.2"/>${puntos}<text x="${x(pts.length-1)}" y="${y(ult.avance)-12}" text-anchor="${pts.length===1?"middle":"end"}" font-family="Source Serif 4, Georgia, serif" font-weight="600" font-size="15" fill="#E2021A">${ult.avance} %</text>${fechas}</svg></div>`;
+}
+function vDocente(){
+  if(!MODO_DEMO && !panel.datos){
+    let guardada = null; try{ guardada = sessionStorage.getItem("cca100-clave"); }catch(e){}
+    if(guardada && !panel.error){ cargarPanel(guardada).then(render).catch(() => { panel.error = "La clave guardada ya no es válida."; render(); }); app.innerHTML = `<section class="banda"><div class="contenedor"><p class="entrada">Cargando…</p></div></section>`; return; }
+    app.innerHTML = `<section class="banda"><div class="contenedor angosto">
+      <p class="ceja">Panel del docente · Privado</p><h1 class="titular medio">Acceso del docente</h1>
+      <form class="form-ingreso" id="form-clave"><label for="clave">Clave</label><div class="campo-linea"><input id="clave" type="password" autocomplete="current-password" required></div>
+      <button class="btn" type="submit">Abrir el panel <span class="flecha">→</span></button><p class="error" role="alert">${panel.error}</p></form></div></section>`;
+    return;
+  }
+  if(MODO_DEMO) cargarPanel();
+  let est = agregar(panel.datos);
+  const grupos = [...new Set(est.map(s => s.grupo))].sort();
+  if(panel.grupo !== "todos") est = est.filter(s => s.grupo === panel.grupo);
+  const orden = {avance:(a,b) => b.avance-a.avance || b.respuestas-a.respuestas, ingresos:(a,b) => b.ingresos-a.ingresos, respuestas:(a,b) => b.respuestas-a.respuestas, tiempo:(a,b) => b.minutos-a.minutos, ultima:(a,b) => b.ultima-a.ultima, nombre:(a,b) => a.correo.localeCompare(b.correo)}[panel.orden];
+  est.sort(orden);
+  const entraron = est.filter(s => s.ingresos > 0);
+  const resp = est.reduce((a,s) => a + s.respuestas, 0);
+  const prom = entraron.length ? Math.round(entraron.reduce((a,s) => a + s.avance, 0)/entraron.length) : 0;
+  const activos = est.filter(s => s.activo7).length;
+  // preguntas más falladas
+  const fallos = {};
+  panel.datos.eventos.filter(e => e.tipo === "respuesta" && (panel.grupo === "todos" || e.grupo === panel.grupo)).forEach(e => { const f = fallos[e.pregunta] = fallos[e.pregunta] || {n:0, mal:0}; f.n++; if(!(e.acierto===true || e.acierto==="TRUE" || e.acierto==="true")) f.mal++; });
+  const dificiles = Object.entries(fallos).filter(([id,f]) => P(id) && f.mal).sort((a,b) => b[1].mal/b[1].n - a[1].mal/a[1].n || b[1].n - a[1].n).slice(0,5);
+  const nombre = s => s.nombre || s.correo.split("@")[0];
+  app.innerHTML = `
+  <section class="banda"><div class="contenedor">
+    <p class="ceja">Panel del docente · Privado</p>
+    <h1 class="titular medio">Quién está estudiando, y cuánto</h1>
+    <p class="entrada">Ingresos, respuestas, tiempo y avance de cada estudiante. ${MODO_DEMO ? "En el demo solo aparece lo registrado en este navegador." : "Solo usted puede ver esta página."}</p>
+    <div class="cifras">
+      <div><b>${entraron.length}<small> / ${est.length}</small></b><span>han entrado al menos una vez</span></div>
+      <div><b>${resp}</b><span>respuestas en total</span></div>
+      <div><b>${prom}<small> %</small></b><span>avance promedio de quienes entraron</span></div>
+      <div><b>${activos}</b><span>activos en los últimos siete días</span></div>
+    </div>
+    <div class="controles">
+      <div class="grupos"><button data-grupo="todos" aria-pressed="${panel.grupo==="todos"}">Todos</button>${grupos.map(g => `<button data-grupo="${g}" aria-pressed="${panel.grupo===g}">${g === "Demo" ? "Demo" : "Grupo " + g}</button>`).join("")}</div>
+      <div class="filtros" style="margin:0"><label for="orden">Ordenar por</label><select id="orden">${[["avance","Avance"],["ingresos","Ingresos"],["respuestas","Respuestas"],["tiempo","Tiempo de estudio"],["ultima","Última actividad"],["nombre","Correo"]].map(([k,t]) => `<option value="${k}" ${panel.orden===k?"selected":""}>${t}</option>`).join("")}</select>
+      <button class="enlace" data-accion="csv" style="margin-left:12px">Descargar CSV</button></div>
+    </div>
+    ${est.length ? `<div class="tabla-wrap"><table class="tabla-panel">
+      <thead><tr><th>Estudiante</th><th>Ingresos</th><th>Respuestas</th><th>Aciertos</th><th>Tiempo</th><th>Avance por estación</th><th>Última vez</th></tr></thead>
+      <tbody>${est.map(s => `
+        <tr class="fila ${s.ingresos ? "" : "inactivo"}" data-est="${s.correo}" aria-expanded="${panel.abierto===s.correo}">
+          <td><div class="est-nombre">${nombre(s)}<small>${s.grupo === "Demo" ? "Demo" : "Grupo " + s.grupo}${s.dias ? ` · ${s.dias} ${s.dias===1?"día":"días"} de estudio` : ""}</small></div></td>
+          <td>${s.ingresos || "—"}</td><td>${s.respuestas || "—"}</td><td>${s.aciertos === null ? "—" : s.aciertos + " %"}</td>
+          <td>${s.ingresos ? (s.minutos < 1 ? "< 1 min" : s.minutos + " min") : "—"}</td>
+          <td style="white-space:nowrap">${tira(s)}<span class="pct">${s.avance} %</span></td>
+          <td style="font-family:var(--sans);font-size:14px">${s.ingresos ? hace(s.ultima) : "No ha entrado"}</td>
+        </tr>
+        ${panel.abierto === s.correo ? `<tr class="detalle"><td colspan="7"><div class="detalle-grid">
+          <div><h4>Su tablero</h4>${tablero(s.estado)}</div>
+          <div><h4>Avance por sesión</h4>${grafico(s)}
+            <table class="sesiones"><thead><tr><th>Sesión</th><th>Duración</th><th>Respuestas</th><th>Aciertos</th><th>Avance</th></tr></thead><tbody>
+            ${s.sesiones.slice().reverse().map(x => `<tr><td>${new Date(x.inicio).toLocaleString("es-CO",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})}</td><td>${(new Date(x.fin)-new Date(x.inicio)) < 60000 ? "< 1 min" : Math.round((new Date(x.fin)-new Date(x.inicio))/60000) + " min"}</td><td>${x.resp}</td><td>${x.resp ? Math.round(x.ok/x.resp*100)+" %" : "—"}</td><td>${x.avance} %</td></tr>`).join("")}
+            </tbody></table></div>
+        </div></td></tr>` : ""}`).join("")}</tbody></table></div>`
+      : `<p class="vacio">Todavía no hay registros. ${MODO_DEMO ? "Entre a la herramienta con un correo @ufps.edu.co, responda algunas preguntas y vuelva aquí." : ""}</p>`}
+  </div></section>
+  ${dificiles.length ? `<section class="banda hueso"><div class="contenedor">
+    <h2 class="seccion">Las preguntas que más se fallan</h2>
+    <p class="seccion-bajada">Útil para decidir qué reforzar en clase antes del examen.</p>
+    <ol class="dificiles">${dificiles.map(([id,f],k) => `<li><span class="d-num">${k+1}</span><span class="d-txt">${resumen(P(id))}<small>Estación ${dos(P(id).est)} · ${E(P(id).est).titulo}</small></span><span class="d-pct">${Math.round(f.mal/f.n*100)} %<small>de ${f.n} ${f.n===1?"intento":"intentos"} fallados</small></span></li>`).join("")}</ol>
+  </div></section>` : ""}`;
+}
+function descargarCSV(){
+  const est = agregar(panel.datos);
+  const filas = [["correo","grupo","ingresos","respuestas","aciertos_pct","minutos","dias_de_estudio","avance_pct","ultima_actividad"]]
+    .concat(est.map(s => [s.correo, s.grupo, s.ingresos, s.respuestas, s.aciertos === null ? "" : s.aciertos, s.minutos, s.dias, s.avance, s.ultima ? new Date(s.ultima).toISOString() : ""]));
+  const csv = "﻿" + filas.map(f => f.map(v => `"${String(v).replace(/"/g,'""')}"`).join(",")).join("\n");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([csv], {type:"text/csv;charset=utf-8"}));
+  a.download = `seguimiento-100-preguntas-${new Date().toISOString().slice(0,10)}.csv`;
+  a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+
+/* ===================== EVENTOS DE LA INTERFAZ ===================== */
+document.addEventListener("submit", ev => {
+  ev.preventDefault();
+  if(ev.target.id === "form-ingreso") entrar(document.getElementById("correo").value);
+  if(ev.target.id === "form-clave"){ panel.error = ""; cargarPanel(document.getElementById("clave").value).then(render).catch(() => { panel.error = "Clave incorrecta."; render(); }); }
+});
+document.addEventListener("click", ev => {
+  const fila = ev.target.closest("tr.fila");
+  if(fila){ panel.abierto = panel.abierto === fila.dataset.est ? null : fila.dataset.est; render(); return; }
+  const b = ev.target.closest("button"); if(!b || b.disabled) return;
+  if(b.dataset.ir){ ir(b.dataset.ir); return; }
+  if(b.dataset.estacion){ const e = +b.dataset.estacion; iniciar(pregDe(e).map(p => p.id), "practica", `Estación ${dos(e)}`); return; }
+  if(b.dataset.op !== undefined){ responder(+b.dataset.op); return; }
+  if(b.dataset.item !== undefined){ const id = sesion.ids[sesion.i]; (sesion.orden[id] = sesion.orden[id] || []).push(+b.dataset.item); render(); return; }
+  if(b.dataset.herr){ herramienta = b.dataset.herr; render(); return; }
+  if(b.dataset.grupo){ panel.grupo = b.dataset.grupo; panel.abierto = null; render(); return; }
+  if(b.dataset.hito !== undefined){ const li = document.getElementById("hito-" + b.dataset.hito); const ab = li.classList.toggle("abierto"); b.setAttribute("aria-expanded", ab); b.querySelector(".h-mas").textContent = ab ? "−" : "+"; return; }
+  const a = b.dataset.accion;
+  if(a === "continuar"){ const pend = PREGUNTAS.filter(p => !dominada(p.id)); const e = pend.length ? pend[0].est : PREGUNTAS[0].est; iniciar(pregDe(e).map(p => p.id), "practica", `Estación ${dos(e)}`); }
+  else if(a === "simular") iniciar(mezclar(PREGUNTAS.map(p => p.id)).slice(0, 25), "simulacro", "Simulacro");
+  else if(a === "repasar") iniciar(mezclar(enRepaso().map(p => p.id)), "errores", "Mis errores");
+  else if(a === "siguiente") siguiente();
+  else if(a === "comprobar") comprobarOrden();
+  else if(a === "deshacer"){ (sesion.orden[sesion.ids[sesion.i]] || []).pop(); render(); }
+  else if(a === "voltear"){ tarjeta.reverso = !tarjeta.reverso; render(); }
+  else if(a === "t-sig"){ tarjeta.i++; tarjeta.reverso = false; render(); }
+  else if(a === "t-ant"){ tarjeta.i--; tarjeta.reverso = false; render(); }
+  else if(a === "salir") salir();
+  else if(a === "csv") descargarCSV();
+  else if(a === "restablecer"){ if(confirm("¿Borrar todos los datos del demo guardados en este navegador?")){ try{ Object.keys(localStorage).filter(k => k.startsWith("cca100-")).forEach(k => localStorage.removeItem(k)); }catch(e){} usuario = null; estado = {q:{}}; panel.datos = null; ir(vista === "docente" ? "docente" : "ruta"); } }
+});
+document.addEventListener("change", ev => {
+  const t = ev.target;
+  if(t.id === "filtro"){ tarjeta.filtro = t.value; tarjeta.i = 0; tarjeta.reverso = false; render(); }
+  if(t.id === "t-tipo"){ tasador.tipo = t.value; render(); }
+  if(t.id === "t-grav"){ tasador.grav = +t.value; render(); }
+  if(t.id === "t-nivel"){ tasador.nivel = +t.value; render(); }
+  if(t.id === "t-ddhh"){ tasador.ddhh = t.checked; render(); }
+  if(t.id === "orden"){ panel.orden = t.value; render(); }
+});
+function rutaPorHash(){ if(location.hash === "#docente"){ vista = "docente"; } render(); }
+addEventListener("hashchange", rutaPorHash);
+if(usuario) evento("ingreso");
+rutaPorHash();
+</script>
+</body>
+</html>
