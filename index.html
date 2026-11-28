@@ -288,17 +288,17 @@ tr.fila-activa td:first-child{color:var(--rojo);font-weight:600}
 .dificiles .d-pct small{display:block;font:400 12px var(--sans);color:var(--gris)}
 
 /* Pie */
-footer.pie{background:#151515;color:#BDBDBD;padding:40px 0 46px;font-size:13.5px}
-footer.pie .pie-fila{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
-footer.pie b{display:block;font:600 19px var(--serif);color:#fff;margin:0 0 4px}
-footer.pie p{margin:0 0 6px;max-width:560px}
-.pie-marca{display:flex;gap:18px;align-items:flex-start;max-width:680px}
-.pie-logo{flex:none;width:64px;height:64px}
-.vigilada{color:#8E8E8E;font-size:12.5px;letter-spacing:.04em;margin:0 0 12px !important}
-.pie-fuentes{color:#8E8E8E}
-.pie-enlace{color:#fff;font-weight:600;text-decoration:none;border-bottom:2px solid var(--rojo);padding-bottom:1px}
+footer.pie{background:#151515;color:#A8A8A8;padding:16px 0;font-size:12.5px;line-height:1.45}
+.pie-fila{display:flex;justify-content:space-between;align-items:center;gap:10px 28px;flex-wrap:wrap}
+.pie-marca{display:flex;gap:12px;align-items:center;min-width:0;flex:1 1 420px;max-width:620px}
+.pie-logo{flex:none;width:38px;height:38px}
+.pie-marca b{display:block;font:600 14.5px/1.25 var(--serif);color:#fff}
+.pie-marca p{margin:0}
+.pie-der{display:flex;flex-direction:column;align-items:flex-end;gap:4px;text-align:right;flex:0 1 auto}
+.pie-enlaces{display:flex;flex-wrap:wrap;gap:4px 20px;justify-content:flex-end;margin:0}
+.pie-enlace{color:#fff;font-weight:600;text-decoration:none;border-bottom:1.5px solid var(--rojo);padding-bottom:1px}
 .pie-enlace:hover .flecha{transform:translateX(4px)}
-.pie-enlaces{display:flex;flex-wrap:wrap;gap:10px 26px}
+.pie-demo-txt{margin:0;color:#8E8E8E}
 .enlace-ext{color:var(--tinta);font-weight:600;text-decoration:none;border-bottom:2px solid var(--rojo);font-size:15px}
 .enlace-ext:hover .flecha{transform:translateX(4px)}
 .jurisprudencia{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:center}
@@ -308,12 +308,14 @@ footer.pie p{margin:0 0 6px;max-width:560px}
 .tarjeta-ext:hover .flecha{transform:translateX(5px)}
 .tarjeta-ext b{font:600 26px/1.15 var(--serif)}
 .ext-url{font-size:14px;color:inherit;opacity:.75}
-footer.pie button{background:none;border:none;padding:0;color:#fff;text-decoration:underline;font-size:13.5px}
+footer.pie button{background:none;border:none;padding:0;color:#D0D0D0;text-decoration:underline;font-size:12.5px}
 
 @media (max-width:980px){
   .mi-avance{grid-template-columns:1fr;gap:34px}
 }
 @media (max-width:860px){
+  .pie-der{align-items:flex-start;text-align:left}
+  .pie-enlaces{justify-content:flex-start}
   .ingreso,.mi-avance,.detalle-grid,.jurisprudencia{grid-template-columns:1fr;gap:34px}
   .nota,.avisos{grid-template-columns:1fr;gap:0}
   .avisos{gap:16px}
@@ -369,14 +371,13 @@ footer.pie button{background:none;border:none;padding:0;color:#fff;text-decorati
       <svg class="pie-logo" role="img" aria-label="Universidad Francisco de Paula Santander"><use href="#ufps-simbolo"/></svg>
       <div>
         <b>Universidad Francisco de Paula Santander</b>
-        <p class="vigilada">Vigilada Mineducación</p>
-        <p>100 preguntas preparatorias para examen final · Derecho Contencioso Administrativo · 2026‑2</p>
-        <p>Prof. Carlos Arturo Ramos Mejía · Magíster en Derecho Constitucional · Especialista en Negociación</p>
-        <p class="pie-enlaces"><a class="pie-enlace" href="https://ww2.ufps.edu.co/" target="_blank" rel="noopener">Visitar la página de la Universidad <span class="flecha">→</span></a><a class="pie-enlace" href="https://consejodeestado.gov.co/buscador-de-jurisprudencia2/index.htm" target="_blank" rel="noopener">Relatoría del Consejo de Estado <span class="flecha">→</span></a></p>
-        <p class="pie-fuentes">Contenido tomado de la base de fuentes verificadas del curso (31 de agosto de 2026) y de la sentencia T-671 de 2017.</p>
+        <p>Vigilada Mineducación · Prof. Carlos Arturo Ramos Mejía, Magíster en Derecho Constitucional y Especialista en Negociación</p>
       </div>
     </div>
-    <div id="pie-demo"></div>
+    <div class="pie-der">
+      <p class="pie-enlaces"><a class="pie-enlace" href="https://ww2.ufps.edu.co/" target="_blank" rel="noopener">Página de la Universidad <span class="flecha">→</span></a><a class="pie-enlace" href="https://consejodeestado.gov.co/buscador-de-jurisprudencia2/index.htm" target="_blank" rel="noopener">Relatoría del Consejo de Estado <span class="flecha">→</span></a></p>
+      <div id="pie-demo"></div>
+    </div>
   </div>
 </footer>
 
@@ -552,7 +553,7 @@ function pintarCabecera(){
 }
 function render(){
   pintarCabecera();
-  document.getElementById("pie-demo").innerHTML = MODO_DEMO ? `<p><b style="font-size:15px">Modo demo</b>Los datos se guardan solo en este navegador; todavía no llegan a la hoja del docente.</p><button data-accion="restablecer">Restablecer el demo</button>` : "";
+  document.getElementById("pie-demo").innerHTML = MODO_DEMO ? `<p class="pie-demo-txt">Modo demo: su avance se guarda solo en este navegador. <button data-accion="restablecer">Restablecer</button></p>` : "";
   if(vista === "docente") return vDocente();
   if(!usuario){ app.innerHTML = vIngreso(); return; }
   app.innerHTML = {ruta:vRuta, sesion:vPregunta, resultado:vResultado, tarjetas:vTarjetas, simulacro:vSimulacro, errores:vErrores, herramientas:vHerramientas}[vista]();
