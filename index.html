@@ -431,7 +431,7 @@ const CONFIG = { CINTA: "preparacion", /* "preparacion": citas para el examen ·
 const MODO_DEMO = !CONFIG.ENDPOINT;
 /* Versión de esta compilación. Si hay una más nueva publicada, la página se recarga sola
    (GitHub Pages deja que el navegador guarde la página hasta 10 minutos). */
-const VERSION = "20261129214439";
+const VERSION = "20261202233659";
 (function buscarVersionNueva(){
   if(!/^https?:/.test(location.protocol)) return;
   fetch(location.pathname + "?nocache=" + Date.now(), {cache:"no-store"}).then(r => r.text()).then(t => {
@@ -539,19 +539,36 @@ addEventListener("pagehide", () => {
   if(navigator.sendBeacon(CONFIG.ENDPOINT, JSON.stringify({accion:"eventos", correo:usuario.correo, eventos:cola, estado, avance:avance()}))) escribir(kCola(usuario.correo), []);
 });
 
+/* Llamada al servidor con espera máxima y reintentos: un tropiezo momentáneo del servidor no debe dejar a nadie por fuera. */
+const PORTAL = "https://abogadossasramosmejia.github.io/100-preguntas/";
+async function pedirServidor(cuerpo, alReintentar){
+  for(let k = 0; k < 3; k++){
+    try{
+      const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 20000);
+      const r = await fetch(CONFIG.ENDPOINT, {method:"POST", body:JSON.stringify(cuerpo), signal:ctl.signal});
+      clearTimeout(t);
+      return await r.json();
+    }catch(e){
+      if(k === 2) throw e;
+      if(alReintentar) alReintentar(k + 1);
+      await new Promise(res => setTimeout(res, 2000 * (k + 1)));
+    }
+  }
+}
 async function entrar(correo){
-  correo = (correo||"").trim().toLowerCase();
+  /* En el celular el teclado puede meter espacios o mayúsculas; si escriben solo el usuario, se completa el dominio. */
+  correo = (correo||"").replace(/[\s\u200B-\u200D\uFEFF]/g, "").toLowerCase();
+  if(correo && !correo.includes("@")) correo += "@ufps.edu.co";
   const err = document.getElementById("err-ingreso");
   if(!/^[a-z0-9._-]+@ufps\.edu\.co$/.test(correo)){ err.textContent = "Escriba su correo institucional, terminado en @ufps.edu.co."; return; }
   let grupo = "Demo", remoto = null, info = {};
   if(!MODO_DEMO){
     err.textContent = "Verificando…";
     try{
-      const r = await fetch(CONFIG.ENDPOINT, {method:"POST", body:JSON.stringify({accion:"entrar", correo})});
-      const j = await r.json();
-      if(!j.ok){ err.textContent = "Ese correo no aparece en las listas del curso. Revise cómo lo escribió."; return; }
+      const j = await pedirServidor({accion:"entrar", correo}, n => { err.textContent = `El servidor tarda en responder. Reintentando (${n} de 2)…`; });
+      if(!j.ok){ err.innerHTML = `Ese correo no aparece en la lista de este curso. Revise cómo lo escribió y que esté en el laboratorio de su curso: <a href="${PORTAL}">ver todos los laboratorios</a>.`; return; }
       grupo = j.grupo; remoto = j.estado; info = j;
-    }catch(e){ err.textContent = "No hay conexión con el servidor. Intente de nuevo en un momento."; return; }
+    }catch(e){ err.textContent = "No fue posible conectar con el servidor. Revise su conexión a internet e intente de nuevo en un minuto; su avance no se pierde."; return; }
   }
   usuario = {correo, grupo, nombre: info.nombre || "", companeros: info.companeros || []};
   escribir(K_USUARIO, usuario);
@@ -700,7 +717,7 @@ function vIngreso(){
       <p class="entrada">Laboratorio de estudio · Examen final</p>
       <form class="form-ingreso" id="form-ingreso" autocomplete="on">
         <label for="correo">Correo institucional</label>
-        <div class="campo-linea"><input id="correo" name="email" type="email" inputmode="email" placeholder="nombre@ufps.edu.co" required></div>
+        <div class="campo-linea"><input id="correo" name="email" type="text" inputmode="email" autocomplete="email" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="nombre@ufps.edu.co" required></div>
         <button class="btn" type="submit">Entrar <span class="flecha">→</span></button>
         <p class="error" id="err-ingreso" role="alert"></p>
         <p class="nota-privada">Su avance queda asociado a su correo, para que pueda continuar desde cualquier dispositivo y para el seguimiento del curso.</p>
